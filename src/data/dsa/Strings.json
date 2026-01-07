@@ -1,0 +1,307 @@
+
+{
+  "Strings": {
+    "Easy": [
+      {
+        "title": "Add Strings",
+        "url": "https://leetcode.com/problems/add-strings/",
+        "difficulty": "Easy",
+        "id": "str-e-001",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Longest Common Prefix",
+        "url": "https://leetcode.com/problems/longest-common-prefix/",
+        "difficulty": "Easy",
+        "id": "str-e-002",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Valid Palindrome II",
+        "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+        "difficulty": "Easy",
+        "id": "str-e-003",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Roman to Integer",
+        "url": "https://leetcode.com/problems/roman-to-integer/",
+        "difficulty": "Easy",
+        "id": "str-e-004",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Implement strStr()",
+        "url": "https://leetcode.com/problems/implement-strstr/",
+        "difficulty": "Easy",
+        "id": "str-e-005",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Valid Anagram",
+        "url": "https://leetcode.com/problems/valid-anagram/",
+        "difficulty": "Easy"
+      },
+      {
+        "title": "Valid Parentheses",
+        "url": "https://leetcode.com/problems/valid-parentheses/",
+        "difficulty": "Easy"
+      }
+    ],
+    "Medium": [
+      {
+        "title": "Longest Substring Without Repeating Characters",
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+        "difficulty": "Medium",
+        "id": "str-m-001",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Remove to Make Valid Parentheses",
+        "url": "https://leetcode.com/problems/minimum-remove-to-makevalid-parentheses/",
+        "difficulty": "Medium",
+        "id": "str-m-002",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Longest Palindromic Substring",
+        "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+        "difficulty": "Medium",
+        "id": "str-m-003",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Group Anagrams",
+        "url": "https://leetcode.com/problems/group-anagrams/",
+        "difficulty": "Medium",
+        "id": "str-m-004",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Generate Parentheses",
+        "url": "https://leetcode.com/problems/generate-parentheses/",
+        "difficulty": "Medium",
+        "id": "str-m-005",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Basic Calculator II",
+        "url": "https://leetcode.com/problems/basic-calculator-ii/",
+        "difficulty": "Medium",
+        "id": "str-m-006",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Integer to Roman",
+        "url": "https://leetcode.com/problems/integer-to-roman/",
+        "difficulty": "Medium",
+        "id": "str-m-007",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Reverse Words in a String",
+        "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+        "difficulty": "Medium",
+        "id": "str-m-008",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Simplify Path",
+        "url": "https://leetcode.com/problems/simplify-path/",
+        "difficulty": "Medium",
+        "id": "str-m-009",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Zigzag Conversion",
+        "url": "https://leetcode.com/problems/zigzag-conversion/",
+        "difficulty": "Medium",
+        "id": "str-m-010",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Text Justification",
+        "url": "https://leetcode.com/problems/text-justification/",
+        "difficulty": "Hard",
+        "id": "str-h-001",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Integer to English Words",
+        "url": "https://leetcode.com/problems/integer-to-english-words/",
+        "difficulty": "Hard",
+        "id": "str-h-002",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Window Substring",
+        "url": "https://leetcode.com/problems/minimum-window-substring/",
+        "difficulty": "Hard",
+        "id": "str-h-003",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Valid Number",
+        "url": "https://leetcode.com/problems/valid-number/",
+        "difficulty": "Hard",
+        "id": "str-h-004",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Distinct Subsequences",
+        "url": "https://leetcode.com/problems/distinct-subsequences/",
+        "difficulty": "Hard",
+        "id": "str-h-005",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Smallest Range Covering Elements from K Lists",
+        "url": "https://leetcode.com/problems/smallest-range-coveringelements-from-k-lists/",
+        "difficulty": "Hard",
+        "id": "str-h-006",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Substring With Concatenation of All Words",
+        "url": "https://leetcode.com/problems/substring-with-concatenationof-all-words/",
+        "difficulty": "Hard",
+        "id": "str-h-007",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}

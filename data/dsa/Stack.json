@@ -1,0 +1,226 @@
+
+{
+  "Stack": {
+    "Easy": [
+      {
+        "title": "Min Stack",
+        "url": "https://leetcode.com/problems/min-stack/",
+        "difficulty": "Easy",
+        "id": "stk-e-001",
+        "details": {
+          "description": "Design a stack that supports push, pop, top, and retrieving the minimum element in constant time. Implement the `MinStack` class: `MinStack()` initializes the stack object. `void push(int val)` pushes the element val onto the stack. `void pop()` removes the element on the top of the stack. `int top()` gets the top element of the stack. `int getMin()` retrieves the minimum element in the stack. You must implement a solution with `O(1)` time complexity for each function.",
+          "examples": [
+            {
+              "input": "[\"MinStack\",\"push\",\"push\",\"push\",\"getMin\",\"pop\",\"top\",\"getMin\"]\n[[],[-2],[0],[-3],[],[],[],[]]",
+              "output": "[null,null,null,null,-3,null,0,-2]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Next Greater Element I",
+        "url": "https://leetcode.com/problems/next-greater-element-i/",
+        "difficulty": "Easy",
+        "id": "stk-e-002",
+        "details": {
+          "description": "The next greater element of some element `x` in an array is the first greater element that is to the right of `x` in the same array. You are given two distinct 0-indexed integer arrays `nums1` and `nums2`, where `nums1` is a subset of `nums2`. For each `0 <= i < nums1.length`, find the index `j` such that `nums1[i] == nums2[j]` and determine the next greater element of `nums2[j]` in `nums2`. If there is no next greater element, then the answer for this query is `-1`. Return an array `ans` of length `nums1.length` such that `ans[i]` is the next greater element as described above.",
+          "examples": [
+            {
+              "input": "nums1 = [4,1,2], nums2 = [1,3,4,2]",
+              "output": "[-1,3,-1]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Backspace String Compare",
+        "url": "https://leetcode.com/problems/backspace-string-compare/",
+        "difficulty": "Easy",
+        "id": "stk-e-003",
+        "details": {
+          "description": "Given two strings `s` and `t`, return `true` if they are equal when both are typed into empty text editors. `'#'` means a backspace character.",
+          "examples": [
+            {
+              "input": "s = \"ab#c\", t = \"ad#c\"",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Implement Queue Using Stacks",
+        "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+        "difficulty": "Easy",
+        "id": "stk-e-004",
+        "details": {
+          "description": "Implement a first in first out (FIFO) queue using only two stacks. The implemented queue should support all the functions of a normal queue (`push`, `peek`, `pop`, and `empty`).",
+          "examples": [
+            {
+              "input": "[\"MyQueue\", \"push\", \"push\", \"peek\", \"pop\", \"empty\"]\n[[], [1], [2], [], [], []]",
+              "output": "[null, null, null, 1, 1, false]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Implement Stack Using Queues",
+        "url": "https://leetcode.com/problems/implement-stack-using-queues/",
+        "difficulty": "Easy",
+        "id": "stk-e-005",
+        "details": {
+          "description": "Implement a last-in-first-out (LIFO) stack using only two queues. The implemented stack should support all the functions of a normal stack (`push`, `top`, `pop`, and `empty`).",
+          "examples": [
+            {
+              "input": "[\"MyStack\", \"push\", \"push\", \"top\", \"pop\", \"empty\"]\n[[], [1], [2], [], [], []]",
+              "output": "[null, null, null, 2, 2, false]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Medium": [
+      {
+        "title": "Remove All Adjacent Duplicates in String II",
+        "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/",
+        "difficulty": "Medium",
+        "id": "stk-m-001",
+        "details": {
+          "description": "You are given a string `s` and an integer `k`, a k duplicate removal consists of choosing `k` adjacent and equal letters from `s` and removing them, causing the left and the right side of the deleted substring to concatenate together. We repeatedly make `k` duplicate removals on `s` until we no longer can. Return the final string after all such duplicate removals have been made.",
+          "examples": [
+            {
+              "input": "s = \"deeedbbcccbdaa\", k = 3",
+              "output": "\"aa\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Daily Temperatures",
+        "url": "https://leetcode.com/problems/daily-temperatures/",
+        "difficulty": "Medium",
+        "id": "stk-m-002",
+        "details": {
+          "description": "Given an array of integers `temperatures` represents the daily temperatures, return an array `answer` such that `answer[i]` is the number of days you have to wait after the `i`th day to get a warmer temperature. If there is no future day for which this is possible, keep `answer[i] == 0` instead.",
+          "examples": [
+            {
+              "input": "temperatures = [73,74,75,71,69,72,76,73]",
+              "output": "[1,1,4,2,1,1,0,0]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Flatten Nested List Iterator",
+        "url": "https://leetcode.com/problems/flatten-nested-list-iterator/",
+        "difficulty": "Medium",
+        "id": "stk-m-003",
+        "details": {
+          "description": "You are given a nested list of integers `nestedList`. Each element is either an integer or a list whose elements may also be integers or other lists. Implement an iterator to flatten it.",
+          "examples": [
+            {
+              "input": "nestedList = [[1,1],2,[1,1]]",
+              "output": "[1,1,2,1,1]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Online Stock Span",
+        "url": "https://leetcode.com/problems/online-stock-span/",
+        "difficulty": "Medium",
+        "id": "stk-m-004",
+        "details": {
+          "description": "Design an algorithm that collects daily price quotes for some stock and returns the span of that stock's price for the current day. The span of the stock's price in a given day is the maximum number of consecutive days (starting from that day and going backward) for which the stock price was less than or equal to the price of that day.",
+          "examples": [
+            {
+              "input": "[\"StockSpanner\", \"next\", \"next\", \"next\", \"next\", \"next\", \"next\", \"next\"]\n[[], [100], [80], [60], [70], [60], [75], [85]]",
+              "output": "[null, 1, 1, 1, 2, 1, 4, 6]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Cost Tree From Leaf Values",
+        "url": "https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/",
+        "difficulty": "Medium",
+        "id": "stk-m-005",
+        "details": {
+          "description": "Given an array `arr` of positive integers, consider all binary trees such that: Each node has either 0 or 2 children. The values of `arr` correspond to the values of each leaf in an in-order traversal of the tree. The value of each non-leaf node is equal to the product of the largest leaf value in its left and right subtree, respectively. Among all possible binary trees considered, return the smallest possible sum of the values of each non-leaf node. It is guaranteed this sum fits into a 32-bit integer.",
+          "examples": [
+            {
+              "input": "arr = [6,2,4]",
+              "output": "32"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Sum of Subarray Minimums",
+        "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+        "difficulty": "Medium",
+        "id": "stk-m-006",
+        "details": {
+          "description": "Given an array of integers `arr`, find the sum of `min(b)` for every (contiguous) subarray `b` of `arr`. Since the answer may be large, return the answer modulo `10^9 + 7`.",
+          "examples": [
+            {
+              "input": "arr = [3,1,2,4]",
+              "output": "17"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Evaluate Reverse Polish Notation",
+        "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+        "difficulty": "Medium",
+        "id": "stk-m-007",
+        "details": {
+          "description": "You are given an array of strings `tokens` that represents an arithmetic expression in a Reverse Polish Notation. Evaluate the expression. Return an integer that represents the value of the expression.",
+          "examples": [
+            {
+              "input": "tokens = [\"2\",\"1\",\"+\",\"3\",\"*\"]",
+              "output": "9"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": []
+  }
+}

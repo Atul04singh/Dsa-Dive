@@ -1,0 +1,470 @@
+
+{
+  "Array": {
+    "Easy": [
+      {
+        "id": "arr-e-001",
+        "title": "Two Sum",
+        "link": "https://leetcode.com/problems/two-sum/",
+        "details": {
+          "description": "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`. You may assume that each input would have exactly one solution, and you may not use the same element twice. You can return the answer in any order.",
+          "examples": [
+            {
+              "input": "nums = [2,7,11,15], target = 9",
+              "output": "[0,1]",
+              "explanation": "Because nums[0] + nums[1] == 9, we return [0, 1]."
+            },
+            {
+              "input": "nums = [3,2,4], target = 6",
+              "output": "[1,2]"
+            },
+            {
+              "input": "nums = [3,3], target = 6",
+              "output": "[0,1]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-002",
+        "title": "Best Time To Buy And Sell Stock",
+        "link": "https://leetcode.com/problems/best-time-to-buy-and-sellstock/",
+        "details": {
+          "description": "You are given an array `prices` where `prices[i]` is the price of a given stock on the `i`th day. You want to maximize your profit by choosing a single day to buy one stock and choosing a different day in the future to sell that stock. Return the maximum profit you can achieve from this transaction. If you cannot achieve any profit, return 0.",
+          "examples": [
+            {
+              "input": "prices = [7,1,5,3,6,4]",
+              "output": "5",
+              "explanation": "Buy on day 2 (price = 1) and sell on day 5 (price = 6), profit = 6-1 = 5. Note that buying on day 2 and selling on day 1 is not allowed because you must buy before you sell."
+            },
+            {
+              "input": "prices = [7,6,4,3,1]",
+              "output": "0",
+              "explanation": "In this case, no transactions are done and the max profit is 0."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-003",
+        "title": "Plus One",
+        "link": "https://leetcode.com/problems/plus-one/",
+        "details": {
+          "description": "You are given a large integer represented as an integer array `digits`, where each `digits[i]` is the `i`th digit of the integer. The digits are ordered from most significant to least significant in left-to-right order. The large integer does not contain any leading 0's. Increment the large integer by one and return the resulting array of digits.",
+          "examples": [
+            {
+              "input": "digits = [1,2,3]",
+              "output": "[1,2,4]",
+              "explanation": "The array represents the integer 123. Incrementing by one gives 123 + 1 = 124. Thus, the result should be [1,2,4]."
+            },
+            {
+              "input": "digits = [9]",
+              "output": "[1,0]",
+              "explanation": "The array represents the integer 9. Incrementing by one gives 9 + 1 = 10. Thus, the result should be [1,0]."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-004",
+        "title": "Move Zeroes",
+        "link": "https://leetcode.com/problems/move-zeroes/",
+        "details": {
+          "description": "Given an integer array `nums`, move all 0's to the end of it while maintaining the relative order of the non-zero elements. Note that you must do this in-place without making a copy of the array.",
+          "examples": [
+            {
+              "input": "nums = [0,1,0,3,12]",
+              "output": "[1,3,12,0,0]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-005",
+        "title": "Best Time To Buy And Sell Stock II",
+        "link": "https://leetcode.com/problems/best-time-to-buy-and-sellstock-ii/",
+        "details": {
+          "description": "You are given an integer array `prices` where `prices[i]` is the price of a given stock on the `i`th day. On each day, you may decide to buy and/or sell the stock. You can only hold at most one share of the stock at any time. However, you can buy it then immediately sell it on the same day. Find and return the maximum profit you can achieve.",
+          "examples": [
+            {
+              "input": "prices = [7,1,5,3,6,4]",
+              "output": "7",
+              "explanation": "Buy on day 2 (price = 1) and sell on day 3 (price = 5), profit = 5-1 = 4. Then buy on day 4 (price = 3) and sell on day 5 (price = 6), profit = 6-3 = 3."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-006",
+        "title": "Running Sum Of 1d Array",
+        "link": "https://leetcode.com/problems/running-sum-of-1d-array/",
+        "details": {
+          "description": "Given an array `nums`. We define a running sum of an array as `runningSum[i] = sum(nums[0]…nums[i])`. Return the running sum of `nums`.",
+          "examples": [
+            {
+              "input": "nums = [1,2,3,4]",
+              "output": "[1,3,6,10]",
+              "explanation": "Running sum is obtained as follows: [1, 1+2, 1+2+3, 1+2+3+4]."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-007",
+        "title": "Find Pivot Index",
+        "link": "https://leetcode.com/problems/find-pivot-index/",
+        "details": {
+          "description": "Given an array of integers `nums`, calculate the pivot index of this array. The pivot index is the index where the sum of all the numbers strictly to the left of the index is equal to the sum of all the numbers strictly to the index's right. If the index is on the left edge of the array, then the left sum is 0 because there are no elements to the left. This also applies to the right edge of the array. Return the leftmost pivot index. If no such index exists, return -1.",
+          "examples": [
+            {
+              "input": "nums = [1,7,3,6,5,6]",
+              "output": "3",
+              "explanation": "The pivot index is 3. Left sum = nums[0] + nums[1] + nums[2] = 1 + 7 + 3 = 11. Right sum = nums[4] + nums[5] = 5 + 6 = 11."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-008",
+        "title": "Majority Element",
+        "link": "https://leetcode.com/problems/majority-element/",
+        "details": {
+          "description": "Given an array `nums` of size `n`, return the majority element. The majority element is the element that appears more than `⌊n / 2⌋` times. You may assume that the majority element always exists in the array.",
+          "examples": [
+            {
+              "input": "nums = [2,2,1,1,1,2,2]",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-009",
+        "title": "Fibonacci Number",
+        "link": "https://leetcode.com/problems/fibonacci-number/",
+        "details": {
+          "description": "The Fibonacci numbers, commonly denoted `F(n)` form a sequence, called the Fibonacci sequence, such that each number is the sum of the two preceding ones, starting from 0 and 1. That is, F(0) = 0, F(1) = 1, F(n) = F(n - 1) + F(n - 2), for n > 1. Given n, calculate F(n).",
+          "examples": [
+            {
+              "input": "n = 4",
+              "output": "3",
+              "explanation": "F(4) = F(3) + F(2) = 2 + 1 = 3."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-010",
+        "title": "Squares Of A Sorted Array",
+        "link": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+        "details": {
+          "description": "Given an integer array `nums` sorted in non-decreasing order, return an array of the squares of each number sorted in non-decreasing order.",
+          "examples": [
+            {
+              "input": "nums = [-4,-1,0,3,10]",
+              "output": "[0,1,9,16,100]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-011",
+        "title": "Pascals Triangle",
+        "link": "https://leetcode.com/problems/pascals-triangle/",
+        "details": {
+          "description": "Given an integer `numRows`, return the first numRows of Pascal's triangle. In Pascal's triangle, each number is the sum of the two numbers directly above it.",
+          "examples": [
+            {
+              "input": "numRows = 5",
+              "output": "[[1],[1,1],[1,2,1],[1,3,3,1],[1,4,6,4,1]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-e-012",
+        "title": "Remove Duplicates From Sorted Array",
+        "link": "https://leetcode.com/problems/remove-duplicates-fromsorted-array/",
+        "details": {
+          "description": "Given an integer array `nums` sorted in non-decreasing order, remove the duplicates in-place such that each unique element appears only once. The relative order of the elements should be kept the same. Then return the number of unique elements in `nums`.",
+          "examples": [
+            {
+              "input": "nums = [0,0,1,1,1,2,2,3,3,4]",
+              "output": "5, nums = [0,1,2,3,4,_,_,_,_,_]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Medium": [
+      {
+        "id": "arr-m-001",
+        "title": "Merge Intervals",
+        "link": "https://leetcode.com/problems/merge-intervals/",
+        "details": {
+          "description": "Given an array of `intervals` where `intervals[i] = [starti, endi]`, merge all overlapping intervals, and return an array of the non-overlapping intervals that cover all the intervals in the input.",
+          "examples": [
+            {
+              "input": "intervals = [[1,3],[2,6],[8,10],[15,18]]",
+              "output": "[[1,6],[8,10],[15,18]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-002",
+        "title": "3Sum",
+        "link": "https://leetcode.com/problems/3sum/",
+        "details": {
+          "description": "Given an integer array nums, return all the triplets `[nums[i], nums[j], nums[k]]` such that `i != j`, `i != k`, and `j != k`, and `nums[i] + nums[j] + nums[k] == 0`. Notice that the solution set must not contain duplicate triplets.",
+          "examples": [
+            {
+              "input": "nums = [-1,0,1,2,-1,-4]",
+              "output": "[[-1,-1,2],[-1,0,1]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-003",
+        "title": "Product Of Array Except Self",
+        "link": "https://leetcode.com/problems/product-of-array-except-self/",
+        "details": {
+          "description": "Given an integer array `nums`, return an array `answer` such that `answer[i]` is equal to the product of all the elements of `nums` except `nums[i]`. The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit integer. You must write an algorithm that runs in O(n) time and without using the division operation.",
+          "examples": [
+            {
+              "input": "nums = [1,2,3,4]",
+              "output": "[24,12,8,6]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-004",
+        "title": "Insert Delete GetRandom O(1)",
+        "link": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+        "details": {
+          "description": "Implement the `RandomizedSet` class: `RandomizedSet()` Initializes the RandomizedSet object. `bool insert(int val)` Inserts an item `val` into the set if not present. Returns `true` if the item was not present, `false` otherwise. `bool remove(int val)` Removes an item `val` from the set if present. Returns `true` if the item was present, `false` otherwise. `int getRandom()` Returns a random element from the current set of elements (it's guaranteed that least one element exists when this method is called). Each element must have the same probability of being returned.",
+          "examples": [],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-005",
+        "title": "Subarray Sum Equals K",
+        "link": "https://leetcode.com/problems/subarray-sum-equals-k/",
+        "details": {
+          "description": "Given an array of integers `nums` and an integer `k`, return the total number of subarrays whose sum equals to `k`.",
+          "examples": [
+            {
+              "input": "nums = [1,1,1], k = 2",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-006",
+        "title": "Next Permutation",
+        "link": "https://leetcode.com/problems/next-permutation/",
+        "details": {
+          "description": "Implement next permutation, which rearranges numbers into the lexicographically next greater permutation of numbers. If such arrangement is not possible, it must rearrange it as the lowest possible order (i.e., sorted in ascending order). The replacement must be in-place and use only constant extra memory.",
+          "examples": [
+            {
+              "input": "nums = [1,2,3]",
+              "output": "[1,3,2]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-007",
+        "title": "Spiral Matrix",
+        "link": "https://leetcode.com/problems/spiral-matrix/",
+        "details": {
+          "description": "Given an `m x n` `matrix`, return all elements of the `matrix` in spiral order.",
+          "examples": [
+            {
+              "input": "matrix = [[1,2,3],[4,5,6],[7,8,9]]",
+              "output": "[1,2,3,6,9,8,7,4,5]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-008",
+        "title": "Container With Most Water",
+        "link": "https://leetcode.com/problems/container-with-most-water/",
+        "details": {
+          "description": "You are given an integer array `height` of length `n`. There are `n` vertical lines drawn such that the two endpoints of the `i`th line are `(i, 0)` and `(i, height[i])`. Find two lines that together with the x-axis form a container, such that the container contains the most water. Return the maximum amount of water a container can store.",
+          "examples": [
+            {
+              "input": "height = [1,8,6,2,5,4,8,3,7]",
+              "output": "49"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-m-009",
+        "title": "Rotate Image",
+        "link": "https://leetcode.com/problems/rotate-image/",
+        "details": {
+          "description": "You are given an `n x n` 2D `matrix` representing an image. Rotate the image by 90 degrees (clockwise). You have to rotate the image in-place, which means you have to modify the input 2D matrix directly. DO NOT allocate another 2D matrix and do the rotation.",
+          "examples": [
+            {
+              "input": "matrix = [[1,2,3],[4,5,6],[7,8,9]]",
+              "output": "[[7,4,1],[8,5,2],[9,6,3]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "id": "arr-h-001",
+        "title": "First Missing Positive",
+        "link": "https://leetcode.com/problems/first-missing-positive/",
+        "details": {
+          "description": "Given an unsorted integer array `nums`, return the smallest missing positive integer. You must implement an algorithm that runs in O(n) time and uses constant extra space.",
+          "examples": [
+            {
+              "input": "nums = [3,4,-1,1]",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-h-002",
+        "title": "Largest Rectangle In Histogram",
+        "link": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+        "details": {
+          "description": "Given an array of integers `heights` representing the histogram's bar height where the width of each bar is 1, return the area of the largest rectangle in the histogram.",
+          "examples": [
+            {
+              "input": "heights = [2,1,5,6,2,3]",
+              "output": "10"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-h-003",
+        "title": "Insert Delete GetRandom O(1) Duplicates Allowed",
+        "link": "https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/",
+        "details": {
+          "description": "Implement the `RandomizedCollection` class: `RandomizedCollection()` Initializes the RandomizedCollection object. `bool insert(int val)` Inserts an item `val` into the collection if not present. Returns `true` if the item was not present, `false` otherwise. `bool remove(int val)` Removes an item `val` from the collection if present. Returns `true` if the item was present, `false` otherwise. `int getRandom()` Returns a random element from the current collection of elements. The probability of each element being returned is linearly related to the number of same value the collection contains.",
+          "examples": [],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-h-004",
+        "title": "Best Time To Buy And Sell Stock III",
+        "link": "https://leetcode.com/problems/best-time-to-buy-and-sellstock-iii/",
+        "details": {
+          "description": "You are given an array `prices` where `prices[i]` is the price of a given stock on the `i`th day. Find the maximum profit you can achieve. You may complete at most two transactions. You may not engage in multiple transactions simultaneously (i.e., you must sell the stock before you buy again).",
+          "examples": [
+            {
+              "input": "prices = [3,3,5,0,0,3,1,4]",
+              "output": "6"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "id": "arr-h-005",
+        "title": "Max Value Of Equation",
+        "link": "https://leetcode.com/problems/max-value-of-equation/",
+        "details": {
+          "description": "You are given an array `points` representing integer coordinates of some points on a 2D-plane, where `points[i] = [xi, yi]`. The value of an equation `yi + yj + |xi - xj|` is calculated for each pair of points `(xi, yi)` and `(xj, yj)` where `xi < xj`. Return the maximum value of the equation.",
+          "examples": [
+            {
+              "input": "points = [[1,3],[2,0],[5,10],[6,-10]], k = 1",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}
+
+    

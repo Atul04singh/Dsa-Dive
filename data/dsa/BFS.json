@@ -1,0 +1,194 @@
+
+{
+  "BFS": {
+    "Easy": [],
+    "Medium": [
+      {
+        "title": "Number of Islands",
+        "url": "https://leetcode.com/problems/number-of-islands/",
+        "difficulty": "Medium",
+        "id": "bfs-m-001",
+        "details": {
+          "description": "Given an m x n 2D binary grid `grid` which represents a map of '1's (land) and '0's (water), return the number of islands. An island is surrounded by water and is formed by connecting adjacent lands horizontally or vertically. You may assume all four edges of the grid are all surrounded by water.",
+          "examples": [
+            {
+              "input": "grid = [\n  [\"1\",\"1\",\"1\",\"1\",\"0\"],\n  [\"1\",\"1\",\"0\",\"1\",\"0\"],\n  [\"1\",\"1\",\"0\",\"0\",\"0\"],\n  [\"0\",\"0\",\"0\",\"0\",\"0\"]\n]",
+              "output": "1"
+            },
+            {
+              "input": "grid = [\n  [\"1\",\"1\",\"0\",\"0\",\"0\"],\n  [\"1\",\"1\",\"0\",\"0\",\"0\"],\n  [\"0\",\"0\",\"1\",\"0\",\"0\"],\n  [\"0\",\"0\",\"0\",\"1\",\"1\"]\n]",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Rotting Oranges",
+        "url": "https://leetcode.com/problems/rotting-oranges/",
+        "difficulty": "Medium",
+        "id": "bfs-m-002",
+        "details": {
+          "description": "You are given an `m x n` `grid` where each cell can have one of three values: `0` representing an empty cell, `1` representing a fresh orange, or `2` representing a rotten orange. Every minute, any fresh orange that is 4-directionally adjacent to a rotten orange becomes rotten. Return the minimum number of minutes that must elapse until no cell has a fresh orange. If this is impossible, return -1.",
+          "examples": [
+            {
+              "input": "grid = [[2,1,1],[1,1,0],[0,1,1]]",
+              "output": "4"
+            },
+            {
+              "input": "grid = [[2,1,1],[0,1,1],[1,0,1]]",
+              "output": "-1",
+              "explanation": "The orange in the bottom left corner (row 2, column 0) is never rotten, because rotting only happens 4-directionally."
+            },
+            {
+              "input": "grid = [[0,2]]",
+              "output": "0",
+              "explanation": "Since there are already no fresh oranges at minute 0, the answer is just 0."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Snakes and Ladders",
+        "url": "https://leetcode.com/problems/snakes-and-ladders/",
+        "difficulty": "Medium",
+        "id": "bfs-m-003",
+        "details": {
+          "description": "You are given an `n x n` integer matrix `board` where the cells are labeled from 1 to `n^2` in a Boustrophedon style starting from the bottom left of the board (i.e. `board[n - 1][0]`) and alternating direction each row. You start on square 1 of the board. In each move, you can move to a square with a number in the range `[curr + 1, min(curr + 6, n^2)]`. If the destination square has a snake or ladder, you must move to the destination of the snake or ladder. Otherwise, you move to the destination square. Return the least number of moves required to reach the square `n^2`. If it is not possible to reach the square, return -1.",
+          "examples": [
+            {
+              "input": "board = [[-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,-1],[-1,35,-1,-1,13,-1],[-1,-1,-1,-1,-1,-1],[-1,15,-1,-1,-1,-1]]",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Is Graph Bipartite?",
+        "url": "https://leetcode.com/problems/is-graph-bipartite/",
+        "difficulty": "Medium",
+        "id": "bfs-m-004",
+        "details": {
+          "description": "There is an undirected graph with `n` nodes, where each node is numbered between `0` and `n - 1`. You are given a 2D array `graph`, where `graph[u]` is an array of nodes that node `u` is adjacent to. More formally, for each `v` in `graph[u]`, there is an undirected edge between `u` and `v`. The graph has the following properties: There are no self-edges (`graph[u]` does not contain `u`). There are no parallel edges (`graph[u]` does not contain duplicate values). If `v` is in `graph[u]`, then `u` is in `graph[v]`. The graph may not be connected, meaning there may be two nodes `u` and `v` such that there is no path between them. A graph is bipartite if the nodes can be partitioned into two independent sets, `A` and `B`, such that every edge in the graph connects a node in set `A` and a node in set `B`. Return `true` if and only if it is bipartite.",
+          "examples": [
+            {
+              "input": "graph = [[1,2,3],[0,2],[0,1,3],[0,2]]",
+              "output": "false"
+            },
+            {
+              "input": "graph = [[1,3],[0,2],[1,3],[0,2]]",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Jumps to Reach Home",
+        "url": "https://leetcode.com/problems/minimum-jumps-to-reachhome/",
+        "difficulty": "Medium",
+        "id": "bfs-m-005",
+        "details": {
+          "description": "A certain bug's home is on the x-axis at position `x`. Help them get there from position `0`. The bug jumps according to the following rules: It can jump exactly `a` positions forward (to the right). It can jump exactly `b` positions backward (to the left). It cannot jump backward twice in a row. It cannot jump to any `forbidden` positions. The bug may jump forward beyond its home, but it cannot jump to positions numbered with negative integers. Given an array of integers `forbidden`, where `forbidden[i]` means that the bug cannot jump to the position `forbidden[i]`, and integers `a`, `b`, and `x`, return the minimum number of jumps to reach its home. If there is no such sequence of jumps, return -1.",
+          "examples": [
+            {
+              "input": "forbidden = [14,4,18,1,15], a = 3, b = 15, x = 9",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Word Ladder",
+        "url": "https://leetcode.com/problems/word-ladder/",
+        "difficulty": "Hard",
+        "id": "bfs-h-001",
+        "details": {
+          "description": "A transformation sequence from word `beginWord` to `endWord` using a dictionary `wordList` is a sequence of words `beginWord -> s1 -> s2 -> ... -> sk` such that: Every adjacent pair of words differs by a single letter. Every `si` for `1 <= i <= k` is in `wordList`. Note that `beginWord` does not need to be in `wordList`. `sk == endWord`. Given two words, `beginWord` and `endWord`, and a dictionary `wordList`, return the number of words in the shortest transformation sequence from `beginWord` to `endWord`, or `0` if no such sequence exists.",
+          "examples": [
+            {
+              "input": "beginWord = \"hit\", endWord = \"cog\", wordList = [\"hot\",\"dot\",\"dog\",\"lot\",\"log\",\"cog\"]",
+              "output": "5"
+            },
+            {
+              "input": "beginWord = \"hit\", endWord = \"cog\", wordList = [\"hot\",\"dot\",\"dog\",\"lot\",\"log\"]",
+              "output": "0"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Word Ladder II",
+        "url": "https://leetcode.com/problems/word-ladder-ii/",
+        "difficulty": "Hard",
+        "id": "bfs-h-002",
+        "details": {
+          "description": "A transformation sequence from word `beginWord` to `endWord` using a dictionary `wordList` is a sequence of words `beginWord -> s1 -> s2 -> ... -> sk` such that: Every adjacent pair of words differs by a single letter. Every `si` for `1 <= i <= k` is in `wordList`. Note that `beginWord` does not need to be in `wordList`. `sk == endWord`. Given two words, `beginWord` and `endWord`, and a dictionary `wordList`, return all the shortest transformation sequences from `beginWord` to `endWord`, or an empty list if no such sequence exists. Each sequence should be returned as a list of words `[beginWord, s1, s2, ..., sk]`.",
+          "examples": [
+            {
+              "input": "beginWord = \"hit\", endWord = \"cog\", wordList = [\"hot\",\"dot\",\"dog\",\"lot\",\"log\",\"cog\"]",
+              "output": "[[\"hit\",\"hot\",\"dot\",\"dog\",\"cog\"],[\"hit\",\"hot\",\"lot\",\"log\",\"cog\"]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Cut Off Trees for Golf Event",
+        "url": "https://leetcode.com/problems/cut-off-trees-for-golf-event/",
+        "difficulty": "Hard",
+        "id": "bfs-h-003",
+        "details": {
+          "description": "You are asked to cut off all the trees in a forest for a golf event. The forest is represented as a 2D map, in the format of a matrix of size `m x n`. `0` represents the obstacle can't be reached. `1` represents the ground can be walked through. The trees are represented by numbers greater than 1, where the number is the tree's height, and can be walked through. You are asked to cut off all the trees in order from shortest to tallest. After cutting a tree, the value at that spot becomes 1 (ground). You start from the position (0, 0). Return the minimum steps you need to walk to cut off all the trees. If you can't cut off all the trees, return -1.",
+          "examples": [
+            {
+              "input": "forest = [[1,2,3],[0,0,4],[7,6,5]]",
+              "output": "6"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Reachable Nodes in Subdivided Graph",
+        "url": "https://leetcode.com/problems/reachable-nodes-in-subdividedgraph/",
+        "difficulty": "Hard",
+        "id": "bfs-h-004",
+        "details": {
+          "description": "You are given an undirected graph of `n` nodes, where the nodes are numbered between `0` and `n - 1`. You are also given a 2D integer array `edges`, where `edges[i] = [ui, vi, cnti]` denotes that there is an edge between nodes `ui` and `vi` in the original graph, and this edge is subdivided into `cnti` new nodes. Return the number of nodes that are reachable from node 0 in this new graph within `maxMoves` moves.",
+          "examples": [
+            {
+              "input": "edges = [[0,1,10],[0,2,1],[1,2,2]], maxMoves = 6, n = 3",
+              "output": "13"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}

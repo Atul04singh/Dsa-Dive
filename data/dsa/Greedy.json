@@ -1,0 +1,219 @@
+
+{
+  "Greedy": {
+    "Easy": [],
+    "Medium": [
+      {
+        "title": "Task Scheduler",
+        "url": "https://leetcode.com/problems/task-scheduler/",
+        "difficulty": "Medium",
+        "id": "greedy-m-001",
+        "details": {
+          "description": "Given a characters array `tasks`, representing the tasks a CPU needs to do, where each letter represents a different task. Tasks could be done in any order. Each task is done in one unit of time. For each unit of time, the CPU could complete either one task or just be idle. However, there is a non-negative integer `n` that represents the cooldown period between two **same tasks** (the same letter in the array), that is that there must be at least `n` units of time between any two same tasks. Return the *least number of units of times that the CPU will take to finish all the given tasks*.",
+          "examples": [
+            {
+              "input": "tasks = [\"A\",\"A\",\"A\",\"B\",\"B\",\"B\"], n = 2",
+              "output": "8",
+              "explanation": "A -> B -> idle -> A -> B -> idle -> A -> B."
+            },
+            {
+              "input": "tasks = [\"A\",\"A\",\"A\",\"B\",\"B\",\"B\"], n = 0",
+              "output": "6"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Gas Station",
+        "url": "https://leetcode.com/problems/gas-station/",
+        "difficulty": "Medium",
+        "id": "greedy-m-002",
+        "details": {
+          "description": "There are `n` gas stations along a circular route, where the amount of gas at the `i`th station is `gas[i]`. You have a car with an unlimited gas tank and it costs `cost[i]` of gas to travel from the `i`th station to its next `(i + 1)`th station. You begin the journey with an empty tank at one of the gas stations. Given two integer arrays `gas` and `cost`, return the starting gas station's index if you can travel around the circuit once in the clockwise direction, otherwise return -1. If there exists a solution, it is guaranteed to be unique.",
+          "examples": [
+            {
+              "input": "gas = [1,2,3,4,5], cost = [3,4,5,1,2]",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Deletion Cost to Avoid Repeating Letters",
+        "url": "https://leetcode.com/problems/minimum-deletion-cost-toavoid-repeating-letters/",
+        "difficulty": "Medium",
+        "id": "greedy-m-003",
+        "details": {
+          "description": "Given a string `s` and an array of integers `cost` where `cost[i]` is the cost of deleting the `i`th character in `s`. Return the minimum cost of deletions such that there are no two identical letters next to each other.",
+          "examples": [
+            {
+              "input": "s = \"abaac\", cost = [1,2,3,4,5]",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Maximum Number of Events That Can Be Attended",
+        "url": "https://leetcode.com/problems/maximum-number-of-eventsthat-can-be-attended/",
+        "difficulty": "Medium",
+        "id": "greedy-m-004",
+        "details": {
+          "description": "You are given an array of `events` where `events[i] = [startDay_i, endDay_i]`. Every event `i` starts at `startDay_i` and ends at `endDay_i`. You can attend an event `i` at any day `d` where `startDay_i <= d <= endDay_i`. You can only attend one event at any time `d`. Return the maximum number of events you can attend.",
+          "examples": [
+            {
+              "input": "events = [[1,2],[2,3],[3,4]]",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Deletions to Make Character Frequencies Unique",
+        "url": "https://leetcode.com/problems/minimum-deletions-to-makecharacter-frequencies-unique/",
+        "difficulty": "Medium",
+        "id": "greedy-m-005",
+        "details": {
+          "description": "A string `s` is called good if there are no two different characters in `s` that have the same frequency. Given a string `s`, return the minimum number of characters you need to delete to make `s` good.",
+          "examples": [
+            {
+              "input": "s = \"aab\"",
+              "output": "0"
+            },
+            {
+              "input": "s = \"aaabbbcc\"",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Remove K Digits",
+        "url": "https://leetcode.com/problems/remove-k-digits/",
+        "difficulty": "Medium",
+        "id": "greedy-m-006",
+        "details": {
+          "description": "Given a non-negative integer `num` represented as a string, remove `k` digits from the number so that the new number is the smallest possible.",
+          "examples": [
+            {
+              "input": "num = \"1432219\", k = 3",
+              "output": "\"1219\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Restore the Array From Adjacent Pairs",
+        "url": "https://leetcode.com/problems/restore-the-array-fromadjacent-pairs/",
+        "difficulty": "Medium",
+        "id": "greedy-m-007",
+        "details": {
+          "description": "There is an integer array `nums` that consists of `n` unique elements, but you have forgotten it. However, you do remember every pair of adjacent elements in `nums`. You are given a 2D integer array `adjacentPairs` of size `n - 1` where each `adjacentPairs[i] = [u_i, v_i]` indicates that the elements `u_i` and `v_i` are adjacent in `nums`. Return the original array `nums`. If there are multiple solutions, return any of them.",
+          "examples": [
+            {
+              "input": "adjacentPairs = [[2,1],[3,4],[3,2]]",
+              "output": "[1,2,3,4]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Non-Overlapping Intervals",
+        "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+        "difficulty": "Medium",
+        "id": "greedy-m-008",
+        "details": {
+          "description": "Given an array of intervals `intervals` where `intervals[i] = [start_i, end_i]`, return the minimum number of intervals you need to remove to make the rest of the intervals non-overlapping.",
+          "examples": [
+            {
+              "input": "intervals = [[1,2],[2,3],[3,4],[1,3]]",
+              "output": "1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Candy",
+        "url": "https://leetcode.com/problems/candy/",
+        "difficulty": "Hard",
+        "id": "greedy-h-001",
+        "details": {
+          "description": "There are `n` children standing in a line. Each child is assigned a rating value given in the integer array `ratings`. You are giving candies to these children subjected to the following requirements: Each child must have at least one candy. Children with a higher rating get more candies than their neighbors. Return the minimum number of candies you need to have to distribute the candies to the children.",
+          "examples": [
+            {
+              "input": "ratings = [1,0,2]",
+              "output": "5"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Number of Taps to Open to Water a Garden",
+        "url": "https://leetcode.com/problems/minimum-number-of-taps-toopen-to-water-a-garden/",
+        "difficulty": "Hard",
+        "id": "greedy-h-002",
+        "details": {
+          "description": "There is a one-dimensional garden on the x-axis. The garden starts at the point `0` and ends at the point `n`. (i.e., the length of the garden is `n`). There are `n + 1` taps located at points `[0, 1, ..., n]` in the garden. Given an integer `n` and an integer array `ranges` of length `n + 1` where `ranges[i]` (0-indexed) is the `i`-th tap can water the area `[i - ranges[i], i + ranges[i]]`. Return the minimum number of taps that should be open to water the whole garden. If the garden cannot be watered, return -1.",
+          "examples": [
+            {
+              "input": "n = 5, ranges = [3,4,1,1,0,0]",
+              "output": "1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Create Maximum Number",
+        "url": "https://leetcode.com/problems/create-maximum-number/",
+        "difficulty": "Hard",
+        "id": "greedy-h-003",
+        "details": {
+          "description": "You are given two integer arrays `nums1` and `nums2` of lengths `m` and `n` respectively. `nums1` and `nums2` represent the digits of two numbers. You are also given an integer `k`. Create the maximum number of length `k <= m + n` from digits of the two numbers. The relative order of the digits from the same array must be preserved. Return an array of the `k` digits representing the answer.",
+          "examples": [
+            {
+              "input": "nums1 = [3,4,6,5], nums2 = [9,1,2,5,8,3], k = 5",
+              "output": "[9,8,6,5,3]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}
+
+    

@@ -1,0 +1,60 @@
+{
+  "Sliding Window": {
+    "Easy": [],
+    "Medium": [],
+    "Hard": [
+      {
+        "title": "Longest Substring with At Least K Repeating Characters",
+        "url": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/",
+        "difficulty": "Hard",
+        "id": "sw-001",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Max Consecutive Ones III",
+        "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+        "difficulty": "Hard",
+        "id": "sw-002",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Grumpy Bookstore Owner",
+        "url": "https://leetcode.com/problems/grumpy-bookstore-owner/",
+        "difficulty": "Hard",
+        "id": "sw-003",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Sliding Window Median",
+        "url": "https://leetcode.com/problems/sliding-window-median/",
+        "difficulty": "Hard",
+        "id": "sw-004",
+        "details": {
+          "description": null,
+          "examples": null,
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}

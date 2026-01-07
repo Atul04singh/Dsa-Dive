@@ -1,0 +1,337 @@
+
+{
+  "Linked List": {
+    "Easy": [],
+    "Medium": [
+      {
+        "title": "Delete Node in a Linked List",
+        "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+        "difficulty": "Medium",
+        "id": "ll-001",
+        "details": {
+          "description": "Write a function to delete a node in a singly-linked list. You will not be given access to the head of the list, instead you will be given access to the node to be deleted directly. It is guaranteed that the node to be deleted is not a tail node in the list.",
+          "examples": [
+            {
+              "input": "head = [4,5,1,9], node = 5",
+              "output": "[4,1,9]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Middle of the Linked List",
+        "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+        "difficulty": "Medium",
+        "id": "ll-002",
+        "details": {
+          "description": "Given the `head` of a singly linked list, return the middle node of the linked list. If there are two middle nodes, return the second middle node.",
+          "examples": [
+            {
+              "input": "head = [1,2,3,4,5]",
+              "output": "[3,4,5]"
+            },
+            {
+              "input": "head = [1,2,3,4,5,6]",
+              "output": "[4,5,6]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Convert Binary Number in a Linked List to Integer",
+        "url": "https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/",
+        "difficulty": "Medium",
+        "id": "ll-003",
+        "details": {
+          "description": "Given `head` which is a reference node to a singly-linked list. The value of each node in the linked list is either 0 or 1. The linked list holds the binary representation of a number. Return the decimal value of the number in the linked list.",
+          "examples": [
+            {
+              "input": "head = [1,0,1]",
+              "output": "5"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Design HashSet",
+        "url": "https://leetcode.com/problems/design-hashset/",
+        "difficulty": "Medium",
+        "id": "ll-004",
+        "details": {
+          "description": "Design a HashSet without using any built-in hash table libraries. Implement `MyHashSet` class: `void add(key)` Inserts the value `key` into the HashSet. `bool contains(key)` Returns whether the value `key` exists in the HashSet or not. `void remove(key)` Removes the value `key` in the HashSet. If `key` does not exist in the HashSet, do nothing.",
+          "examples": [
+            {
+              "input": "[\"MyHashSet\", \"add\", \"add\", \"contains\", \"contains\", \"add\", \"contains\", \"remove\", \"contains\"]\n[[], [1], [2], [1], [3], [2], [2], [2], [2]]",
+              "output": "[null, null, null, true, false, null, true, null, false]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Design HashMap",
+        "url": "https://leetcode.com/problems/design-hashmap/",
+        "difficulty": "Medium",
+        "id": "ll-005",
+        "details": {
+          "description": "Design a HashMap without using any built-in hash table libraries. Implement the `MyHashMap` class: `MyHashMap()` initializes the object with an empty map. `void put(int key, int value)` inserts a `(key, value)` pair into the HashMap. If the `key` already exists in the map, update the corresponding `value`. `int get(int key)` returns the value to which the specified `key` is mapped, or `-1` if this map contains no mapping for the `key`. `void remove(key)` removes the `key` and its corresponding `value` if the map contains the mapping for the `key`.",
+          "examples": [
+            {
+              "input": "[\"MyHashMap\", \"put\", \"put\", \"get\", \"get\", \"put\", \"get\", \"remove\", \"get\"]\n[[], [1, 1], [2, 2], [1], [3], [2, 1], [2], [2], [2]]",
+              "output": "[null, null, null, 1, -1, null, 1, null, -1]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Reverse Linked List",
+        "url": "https://leetcode.com/problems/reverse-linked-list/",
+        "difficulty": "Medium",
+        "id": "ll-006",
+        "details": {
+          "description": "Given the `head` of a singly linked list, reverse the list, and return the reversed list.",
+          "examples": [
+            {
+              "input": "head = [1,2,3,4,5]",
+              "output": "[5,4,3,2,1]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Reverse Nodes in k-Group",
+        "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+        "difficulty": "Medium",
+        "id": "ll-007",
+        "details": {
+          "description": "Given the `head` of a linked list, reverse the nodes of the list `k` at a time, and return the modified list. `k` is a positive integer and is less than or equal to the length of the linked list. If the number of nodes is not a multiple of `k` then left-out nodes, in the end, should remain as it is. You may not alter the values in the list's nodes, only nodes themselves may be changed.",
+          "examples": [
+            {
+              "input": "head = [1,2,3,4,5], k = 2",
+              "output": "[2,1,4,3,5]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Merge Two Sorted Lists",
+        "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+        "difficulty": "Medium",
+        "id": "ll-008",
+        "details": {
+          "description": "You are given the heads of two sorted linked lists `list1` and `list2`. Merge the two lists in a one sorted list. The list should be made by splicing together the nodes of the first two lists. Return the head of the merged linked list.",
+          "examples": [
+            {
+              "input": "list1 = [1,2,4], list2 = [1,3,4]",
+              "output": "[1,1,2,3,4,4]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Merge k Sorted Lists",
+        "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+        "difficulty": "Medium",
+        "id": "ll-009",
+        "details": {
+          "description": "You are given an array of `k` linked-lists `lists`, each linked-list is sorted in ascending order. Merge all the linked-lists into one sorted linked-list and return it.",
+          "examples": [
+            {
+              "input": "lists = [[1,4,5],[1,3,4],[2,6]]",
+              "output": "[1,1,2,3,4,4,5,6]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Remove Duplicates From Sorted List",
+        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+        "difficulty": "Medium",
+        "id": "ll-010",
+        "details": {
+          "description": "Given the `head` of a sorted linked list, delete all duplicates such that each element appears only once. Return the linked list sorted as well.",
+          "examples": [
+            {
+              "input": "head = [1,1,2]",
+              "output": "[1,2]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Linked List Cycle",
+        "url": "https://leetcode.com/problems/linked-list-cycle/",
+        "difficulty": "Medium",
+        "id": "ll-011",
+        "details": {
+          "description": "Given `head`, the head of a linked list, determine if the linked list has a cycle in it. There is a cycle in a linked list if there is some node in the list that can be reached again by continuously following the `next` pointer. Internally, `pos` is used to denote the index of the node that tail's `next` pointer is connected to. Note that `pos` is not passed as a parameter. Return `true` if there is a cycle in the linked list. Otherwise, return `false`.",
+          "examples": [
+            {
+              "input": "head = [3,2,0,-4], pos = 1",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Linked List Cycle II",
+        "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+        "difficulty": "Medium",
+        "id": "ll-012",
+        "details": {
+          "description": "Given the `head` of a linked list, return the node where the cycle begins. If there is no cycle, return `null`. There is a cycle in a linked list if there is some node in the list that can be reached again by continuously following the `next` pointer. Internally, `pos` is used to denote the index of the node that tail's `next` pointer is connected to. It is `-1` if there is no cycle. Note that `pos` is not passed as a parameter.",
+          "examples": [
+            {
+              "input": "head = [3,2,0,-4], pos = 1",
+              "output": "tail connects to node index 1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Intersection of Two Linked Lists",
+        "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+        "difficulty": "Medium",
+        "id": "ll-013",
+        "details": {
+          "description": "Given the heads of two singly linked-lists `headA` and `headB`, return the node at which the two lists intersect. If the two linked lists have no intersection at all, return `null`.",
+          "examples": [
+            {
+              "input": "intersectVal = 8, listA = [4,1,8,4,5], listB = [5,6,1,8,4,5], skipA = 2, skipB = 3",
+              "output": "Intersected at '8'"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Palindrome Linked List",
+        "url": "https://leetcode.com/problems/palindrome-linked-list/",
+        "difficulty": "Medium",
+        "id": "ll-014",
+        "details": {
+          "description": "Given the `head` of a singly linked list, return `true` if it is a palindrome or `false` otherwise.",
+          "examples": [
+            {
+              "input": "head = [1,2,2,1]",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Remove Linked List Elements",
+        "url": "https://leetcode.com/problems/remove-linked-list-elements/",
+        "difficulty": "Medium",
+        "id": "ll-015",
+        "details": {
+          "description": "Given the `head` of a linked list and an integer `val`, remove all the nodes of the linked list that has `Node.val == val`, and return the new head.",
+          "examples": [
+            {
+              "input": "head = [1,2,6,3,4,5,6], val = 6",
+              "output": "[1,2,3,4,5]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Design Browser History",
+        "url": "https://leetcode.com/problems/design-browser-history/",
+        "difficulty": "Medium",
+        "id": "ll-016",
+        "details": {
+          "description": "You have a browser of one tab where you start on the `homepage` and you can visit another `url`, get back in the history number of `steps` or move forward in the history number of `steps`. Implement the `BrowserHistory` class:",
+          "examples": [
+            {
+              "input": "[\"BrowserHistory\",\"visit\",\"visit\",\"visit\",\"back\",\"back\",\"forward\",\"visit\",\"forward\",\"back\",\"back\"]\n[[\"leetcode.com\"],[\"google.com\"],[\"facebook.com\"],[\"youtube.com\"],[1],[1],[1],[\"linkedin.com\"],[2],[2],[7]]",
+              "output": "[null,null,null,null,\"facebook.com\",\"google.com\",\"facebook.com\",null,\"linkedin.com\",\"google.com\",\"leetcode.com\"]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "LRU Cache",
+        "url": "https://leetcode.com/problems/lru-cache/",
+        "difficulty": "Medium",
+        "id": "ll-017",
+        "details": {
+          "description": "Design a data structure that follows the constraints of a Least Recently Used (LRU) cache. Implement the `LRUCache` class: `LRUCache(int capacity)` Initialize the LRU cache with positive size `capacity`. `int get(int key)` Return the value of the `key` if the key exists, otherwise return -1. `void put(int key, int value)` Update the value of the `key` if the `key` exists. Otherwise, add the `key-value` pair to the cache. If the number of keys exceeds the `capacity` from this operation, evict the least recently used key.",
+          "examples": [
+            {
+              "input": "[\"LRUCache\", \"put\", \"put\", \"get\", \"put\", \"get\", \"put\", \"get\", \"get\", \"get\"]\n[[2], [1, 1], [2, 2], [1], [3, 3], [2], [4, 4], [1], [3], [4]]",
+              "output": "[null, null, null, 1, null, -1, null, -1, 3, 4]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Copy List with Random Pointer",
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+        "difficulty": "Medium",
+        "id": "ll-018",
+        "details": {
+          "description": "A linked list of length `n` is given such that each node contains an additional random pointer, which could point to any node in the list, or `null`. Construct a deep copy of the list. The deep copy should consist of exactly `n` brand new nodes, where each new node has its value set to the value of its corresponding original node. Both the `next` and `random` pointer of the new nodes should point to new nodes in the copied list such that the pointers in the original list and copied list represent the same list state. None of the pointers in the new list should point to nodes in the original list.",
+          "examples": [
+            {
+              "input": "head = [[7,null],[13,0],[11,4],[10,2],[1,0]]",
+              "output": "[[7,null],[13,0],[11,4],[10,2],[1,0]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": []
+  }
+}

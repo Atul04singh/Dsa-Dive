@@ -1,0 +1,520 @@
+
+{
+  "Strings": {
+    "Easy": [
+      {
+        "title": "Add Strings",
+        "url": "https://leetcode.com/problems/add-strings/",
+        "difficulty": "Easy",
+        "id": "str-e-001",
+        "details": {
+          "description": "Given two non-negative integers, num1 and num2 represented as string, return the sum of num1 and num2 as a string. You must not use any built-in BigInteger library or convert the inputs to integer directly.",
+          "examples": [
+            {
+              "input": "num1 = \"11\", num2 = \"123\"",
+              "output": "\"134\""
+            },
+            {
+              "input": "num1 = \"456\", num2 = \"77\"",
+              "output": "\"533\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Longest Common Prefix",
+        "url": "https://leetcode.com/problems/longest-common-prefix/",
+        "difficulty": "Easy",
+        "id": "str-e-002",
+        "details": {
+          "description": "Write a function to find the longest common prefix string amongst an array of strings. If there is no common prefix, return an empty string \"\".",
+          "examples": [
+            {
+              "input": "strs = [\"flower\",\"flow\",\"flight\"]",
+              "output": "\"fl\""
+            },
+            {
+              "input": "strs = [\"dog\",\"racecar\",\"car\"]",
+              "output": "\"\"",
+              "explanation": "There is no common prefix among the input strings."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Valid Palindrome II",
+        "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+        "difficulty": "Easy",
+        "id": "str-e-003",
+        "details": {
+          "description": "Given a string s, return true if the s can be palindrome after deleting at most one character from it.",
+          "examples": [
+            {
+              "input": "s = \"aba\"",
+              "output": "true"
+            },
+            {
+              "input": "s = \"abca\"",
+              "output": "true",
+              "explanation": "You could delete the character 'c'."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Roman to Integer",
+        "url": "https://leetcode.com/problems/roman-to-integer/",
+        "difficulty": "Easy",
+        "id": "str-e-004",
+        "details": {
+          "description": "Roman numerals are represented by seven different symbols: I, V, X, L, C, D and M. Given a roman numeral, convert it to an integer.",
+          "examples": [
+            {
+              "input": "s = \"III\"",
+              "output": "3"
+            },
+            {
+              "input": "s = \"LVIII\"",
+              "output": "58",
+              "explanation": "L = 50, V= 5, III = 3."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Implement strStr()",
+        "url": "https://leetcode.com/problems/implement-strstr/",
+        "difficulty": "Easy",
+        "id": "str-e-005",
+        "details": {
+          "description": "Return the index of the first occurrence of needle in haystack, or -1 if needle is not part of haystack.",
+          "examples": [
+            {
+              "input": "haystack = \"hello\", needle = \"ll\"",
+              "output": "2"
+            },
+            {
+              "input": "haystack = \"aaaaa\", needle = \"bba\"",
+              "output": "-1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Valid Anagram",
+        "url": "https://leetcode.com/problems/valid-anagram/",
+        "difficulty": "Easy",
+        "details": {
+          "description": "Given two strings s and t, return true if t is an anagram of s, and false otherwise. An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.",
+          "examples": [
+            {
+              "input": "s = \"anagram\", t = \"nagaram\"",
+              "output": "true"
+            },
+            {
+              "input": "s = \"rat\", t = \"car\"",
+              "output": "false"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Valid Parentheses",
+        "url": "https://leetcode.com/problems/valid-parentheses/",
+        "difficulty": "Easy",
+        "details": {
+          "description": "Given a string s containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid. An input string is valid if: Open brackets must be closed by the same type of brackets. Open brackets must be closed in the correct order.",
+          "examples": [
+            {
+              "input": "s = \"()\"",
+              "output": "true"
+            },
+            {
+              "input": "s = \"()[]{}\"",
+              "output": "true"
+            },
+            {
+              "input": "s = \"(]\"",
+              "output": "false"
+            }
+          ]
+        }
+      }
+    ],
+    "Medium": [
+      {
+        "title": "Longest Substring Without Repeating Characters",
+        "url": "https://leetcode.com/problems/longest-substring-withoutrepeating-characters/",
+        "difficulty": "Medium",
+        "id": "str-m-001",
+        "details": {
+          "description": "Given a string s, find the length of the longest substring without repeating characters.",
+          "examples": [
+            {
+              "input": "s = \"abcabcbb\"",
+              "output": "3",
+              "explanation": "The answer is \"abc\", with the length of 3."
+            },
+            {
+              "input": "s = \"bbbbb\"",
+              "output": "1",
+              "explanation": "The answer is \"b\", with the length of 1."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Remove to Make Valid Parentheses",
+        "url": "https://leetcode.com/problems/minimum-remove-to-makevalid-parentheses/",
+        "difficulty": "Medium",
+        "id": "str-m-002",
+        "details": {
+          "description": "Given a string s of '(' , ')' and lowercase English characters. Your task is to remove the minimum number of parentheses ( '(' or ')', in any positions ) so that the resulting parentheses string is valid and return any valid string.",
+          "examples": [
+            {
+              "input": "s = \"lee(t(c)o)de)\"",
+              "output": "\"lee(t(c)o)de\"",
+              "explanation": "\"lee(t(co)de)\" , \"lee(t(c)ode)\" would also be accepted."
+            },
+            {
+              "input": "s = \"a)b(c)d\"",
+              "output": "\"ab(c)d\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Longest Palindromic Substring",
+        "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+        "difficulty": "Medium",
+        "id": "str-m-003",
+        "details": {
+          "description": "Given a string s, return the longest palindromic substring in s.",
+          "examples": [
+            {
+              "input": "s = \"babad\"",
+              "output": "\"bab\"",
+              "explanation": "\"aba\" is also a valid answer."
+            },
+            {
+              "input": "s = \"cbbd\"",
+              "output": "\"bb\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Group Anagrams",
+        "url": "https://leetcode.com/problems/group-anagrams/",
+        "difficulty": "Medium",
+        "id": "str-m-004",
+        "details": {
+          "description": "Given an array of strings strs, group the anagrams together. You can return the answer in any order. An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.",
+          "examples": [
+            {
+              "input": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+              "output": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Generate Parentheses",
+        "url": "https://leetcode.com/problems/generate-parentheses/",
+        "difficulty": "Medium",
+        "id": "str-m-005",
+        "details": {
+          "description": "Given n pairs of parentheses, write a function to generate all combinations of well-formed parentheses.",
+          "examples": [
+            {
+              "input": "n = 3",
+              "output": "[\"((()))\",\"(()())\",\"(())()\",\"()(())\",\"()()()\"]"
+            },
+            {
+              "input": "n = 1",
+              "output": "[\"()\"]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Basic Calculator II",
+        "url": "https://leetcode.com/problems/basic-calculator-ii/",
+        "difficulty": "Medium",
+        "id": "str-m-006",
+        "details": {
+          "description": "Given a string s which represents an expression, evaluate this expression and return its value. The integer division should truncate toward zero.",
+          "examples": [
+            {
+              "input": "s = \"3+2*2\"",
+              "output": "7"
+            },
+            {
+              "input": "s = \" 3/2 \"",
+              "output": "1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Integer to Roman",
+        "url": "https://leetcode.com/problems/integer-to-roman/",
+        "difficulty": "Medium",
+        "id": "str-m-007",
+        "details": {
+          "description": "Given an integer, convert it to a roman numeral.",
+          "examples": [
+            {
+              "input": "num = 58",
+              "output": "\"LVIII\"",
+              "explanation": "L = 50, V = 5, III = 3."
+            },
+            {
+              "input": "num = 1994",
+              "output": "\"MCMXCIV\"",
+              "explanation": "M = 1000, CM = 900, XC = 90 and IV = 4."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Reverse Words in a String",
+        "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+        "difficulty": "Medium",
+        "id": "str-m-008",
+        "details": {
+          "description": "Given an input string s, reverse the order of the words. A word is defined as a sequence of non-space characters. The words in s will be separated by at least one space.",
+          "examples": [
+            {
+              "input": "s = \"the sky is blue\"",
+              "output": "\"blue is sky the\""
+            },
+            {
+              "input": "s = \"  hello world  \"",
+              "output": "\"world hello\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Simplify Path",
+        "url": "https://leetcode.com/problems/simplify-path/",
+        "difficulty": "Medium",
+        "id": "str-m-009",
+        "details": {
+          "description": "Given a string path, which is an absolute path (starting with a slash '/') to a file or directory in a Unix-style file system, convert it to the simplified canonical path.",
+          "examples": [
+            {
+              "input": "path = \"/home/\"",
+              "output": "\"/home\""
+            },
+            {
+              "input": "path = \"/../\"",
+              "output": "\"/\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Zigzag Conversion",
+        "url": "https://leetcode.com/problems/zigzag-conversion/",
+        "difficulty": "Medium",
+        "id": "str-m-010",
+        "details": {
+          "description": "The string \"PAYPALISHIRING\" is written in a zigzag pattern on a given number of rows like this: (you may want to display this pattern in a fixed font for better legibility)\n\nP   A   H   N\nA P L S I I G\nY   I   R\n\nAnd then read line by line: \"PAHNAPLSIIGYIR\". Write the code that will take a string and make this conversion given a number of rows.",
+          "examples": [
+            {
+              "input": "s = \"PAYPALISHIRING\", numRows = 3",
+              "output": "\"PAHNAPLSIIGYIR\""
+            },
+            {
+              "input": "s = \"PAYPALISHIRING\", numRows = 4",
+              "output": "\"PINALSIGYAHRPI\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Text Justification",
+        "url": "https://leetcode.com/problems/text-justification/",
+        "difficulty": "Hard",
+        "id": "str-h-001",
+        "details": {
+          "description": "Given an array of words and a width maxWidth, format the text such that each line has exactly maxWidth characters and is fully (left and right) justified.",
+          "examples": [
+            {
+              "input": "words = [\"This\", \"is\", \"an\", \"example\", \"of\", \"text\", \"justification.\"], maxWidth = 16",
+              "output": "[\n   \"This    is    an\",\n   \"example  of text\",\n   \"justification.  \"\n]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Integer to English Words",
+        "url": "https://leetcode.com/problems/integer-to-english-words/",
+        "difficulty": "Hard",
+        "id": "str-h-002",
+        "details": {
+          "description": "Convert a non-negative integer num to its English words representation.",
+          "examples": [
+            {
+              "input": "num = 123",
+              "output": "\"One Hundred Twenty Three\""
+            },
+            {
+              "input": "num = 12345",
+              "output": "\"Twelve Thousand Three Hundred Forty Five\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Window Substring",
+        "url": "https://leetcode.com/problems/minimum-window-substring/",
+        "difficulty": "Hard",
+        "id": "str-h-003",
+        "details": {
+          "description": "Given two strings s and t of lengths m and n respectively, return the minimum window substring of s such that every character in t (including duplicates) is included in the window. If there is no such substring, return the empty string \"\".",
+          "examples": [
+            {
+              "input": "s = \"ADOBECODEBANC\", t = \"ABC\"",
+              "output": "\"BANC\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Valid Number",
+        "url": "https://leetcode.com/problems/valid-number/",
+        "difficulty": "Hard",
+        "id": "str-h-004",
+        "details": {
+          "description": "A valid number can be split up into these components (in order): A (optional) sign character (either '+' or '-'). One of the following: One or more digits, followed by a dot '.'. One or more digits, followed by a dot '.', followed by one or more digits. A dot '.', followed by one or more digits. An (optional) exponent part (either 'e' or 'E'), followed by an (optional) sign character (either '+' or '-'), followed by one or more digits.",
+          "examples": [
+            {
+              "input": "s = \"0\"",
+              "output": "true"
+            },
+            {
+              "input": "s = \"e\"",
+              "output": "false"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Distinct Subsequences",
+        "url": "https://leetcode.com/problems/distinct-subsequences/",
+        "difficulty": "Hard",
+        "id": "str-h-005",
+        "details": {
+          "description": "Given two strings s and t, return the number of distinct subsequences of s which equals t.",
+          "examples": [
+            {
+              "input": "s = \"rabbbit\", t = \"rabbit\"",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Smallest Range Covering Elements from K Lists",
+        "url": "https://leetcode.com/problems/smallest-range-coveringelements-from-k-lists/",
+        "difficulty": "Hard",
+        "id": "str-h-006",
+        "details": {
+          "description": "You have k lists of sorted integers in non-decreasing order. Find the smallest range that includes at least one number from each of the k lists.",
+          "examples": [
+            {
+              "input": "nums = [[4,10,15,24,26],[0,9,12,20],[5,18,22,30]]",
+              "output": "[20,24]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Substring With Concatenation of All Words",
+        "url": "https://leetcode.com/problems/substring-with-concatenationof-all-words/",
+        "difficulty": "Hard",
+        "id": "str-h-007",
+        "details": {
+          "description": "You are given a string s and an array of strings words of the same length. Return all starting indices of substring(s) in s that is a concatenation of each word in words exactly once, in any order, and without any intervening characters.",
+          "examples": [
+            {
+              "input": "s = \"barfoothefoobarman\", words = [\"foo\",\"bar\"]",
+              "output": "[0,9]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}

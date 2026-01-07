@@ -1,0 +1,341 @@
+
+{
+  "Binary Search": {
+    "Easy": [
+      {
+        "title": "Sqrt(x)",
+        "url": "https://leetcode.com/problems/sqrtx/",
+        "difficulty": "Easy",
+        "id": "bs-e-001",
+        "details": {
+          "description": "Given a non-negative integer `x`, compute and return the square root of `x`. Since the return type is an integer, the decimal digits are truncated, and only the integer part of the result is returned.",
+          "examples": [
+            {
+              "input": "x = 4",
+              "output": "2"
+            },
+            {
+              "input": "x = 8",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Binary Search",
+        "url": "https://leetcode.com/problems/binary-search/",
+        "difficulty": "Easy",
+        "id": "bs-e-002",
+        "details": {
+          "description": "Given a sorted (in ascending order) integer array `nums` of `n` elements and a `target` value, write a function to search `target` in `nums`. If `target` exists, then return its index, otherwise return -1.",
+          "examples": [
+            {
+              "input": "nums = [-1,0,3,5,9,12], target = 9",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Count Negative Numbers in a Sorted Matrix",
+        "url": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/",
+        "difficulty": "Easy",
+        "id": "bs-e-003",
+        "details": {
+          "description": "Given a `m x n` matrix `grid` which is sorted in non-increasing order both row-wise and column-wise, return the number of negative numbers in `grid`.",
+          "examples": [
+            {
+              "input": "grid = [[4,3,2,-1],[3,2,1,-1],[1,1,-1,-2],[-1,-1,-2,-3]]",
+              "output": "8"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Peak Index in a Mountain Array",
+        "url": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+        "difficulty": "Easy",
+        "id": "bs-e-004",
+        "details": {
+          "description": "An array `arr` is a mountain if the following properties hold: `arr.length >= 3` and there exists some `i` with `0 < i < arr.length - 1` such that: `arr[0] < arr[1] < ... < arr[i-1] < arr[i]` and `arr[i] > arr[i+1] > ... > arr[arr.length - 1]`. Given a mountain array `arr`, return the index `i` such that `arr[0] < arr[1] < ... < arr[i-1] < arr[i] > arr[i+1] > ... > arr[arr.length - 1]`.",
+          "examples": [
+            {
+              "input": "arr = [0,1,0]",
+              "output": "1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Medium": [
+      {
+        "title": "Time Based Key Value Store",
+        "url": "https://leetcode.com/problems/time-based-key-value-store/",
+        "difficulty": "Medium",
+        "id": "bs-m-001",
+        "details": {
+          "description": "Design a time-based key-value data structure that can store multiple values for the same key at different time stamps and retrieve the key's value at a certain timestamp.",
+          "examples": [
+            {
+              "input": "[\"TimeMap\", \"set\", \"get\", \"get\", \"set\", \"get\", \"get\"]\n[[], [\"foo\", \"bar\", 1], [\"foo\", 1], [\"foo\", 3], [\"foo\", \"bar2\", 4], [\"foo\", 4], [\"foo\", 5]]",
+              "output": "[null, null, \"bar\", \"bar\", null, \"bar2\", \"bar2\"]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Search in Rotated Sorted Array",
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+        "difficulty": "Medium",
+        "id": "bs-m-002",
+        "details": {
+          "description": "There is an integer array `nums` sorted in ascending order (with distinct values). Prior to being passed to your function, `nums` is possibly rotated at an unknown pivot index `k` (`1 <= k < nums.length`). Given the array `nums` after the possible rotation and an integer `target`, return the index of `target` if it is in `nums`, or -1 if it is not in `nums`.",
+          "examples": [
+            {
+              "input": "nums = [4,5,6,7,0,1,2], target = 0",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Pow(x, n)",
+        "url": "https://leetcode.com/problems/powx-n/",
+        "difficulty": "Medium",
+        "id": "bs-m-003",
+        "details": {
+          "description": "Implement `pow(x, n)`, which calculates `x` raised to the power `n` (i.e., x^n).",
+          "examples": [
+            {
+              "input": "x = 2.00000, n = 10",
+              "output": "1024.00000"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Find First and Last Position of Element in Sorted Array",
+        "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+        "difficulty": "Medium",
+        "id": "bs-m-004",
+        "details": {
+          "description": "Given an array of integers `nums` sorted in non-decreasing order, find the starting and ending position of a given `target` value. If `target` is not found in the array, return `[-1, -1]`. You must write an algorithm with `O(log n)` runtime complexity.",
+          "examples": [
+            {
+              "input": "nums = [5,7,7,8,8,10], target = 8",
+              "output": "[3,4]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Find Peak Element",
+        "url": "https://leetcode.com/problems/find-peak-element/",
+        "difficulty": "Medium",
+        "id": "bs-m-005",
+        "details": {
+          "description": "A peak element is an element that is strictly greater than its neighbors. Given a 0-indexed integer array `nums`, find a peak element, and return its index. If the array contains multiple peaks, return the index to any of the peaks.",
+          "examples": [
+            {
+              "input": "nums = [1,2,3,1]",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Search a 2D Matrix",
+        "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+        "difficulty": "Medium",
+        "id": "bs-m-006",
+        "details": {
+          "description": "You are given an `m x n` integer matrix `matrix` with the following two properties: Each row is sorted in non-decreasing order. The first integer of each row is greater than the last integer of the previous row. Given an integer `target`, return `true` if `target` is in `matrix` or `false` otherwise. You must write a solution in `O(log(m * n))` time complexity.",
+          "examples": [
+            {
+              "input": "matrix = [[1,3,5,7],[10,11,16,20],[23,30,34,60]], target = 3",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Divide Two Integers",
+        "url": "https://leetcode.com/problems/divide-two-integers/",
+        "difficulty": "Medium",
+        "id": "bs-m-007",
+        "details": {
+          "description": "Given two integers `dividend` and `divisor`, divide two integers without using multiplication, division, and mod operator. The integer division should truncate toward zero, which means losing its fractional part.",
+          "examples": [
+            {
+              "input": "dividend = 10, divisor = 3",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Capacity to Ship Packages Within D Days",
+        "url": "https://leetcode.com/problems/capacity-to-ship-packageswithin-d-days/",
+        "difficulty": "Medium",
+        "id": "bs-m-008",
+        "details": {
+          "description": "A conveyor belt has packages that must be shipped from one port to another within `days` days. The `i`th package on the conveyor belt has a weight of `weights[i]`. Each day, we load the ship with packages on the conveyor belt (in the order given by `weights`). We may not load more weight than the maximum weight capacity of the ship. Return the least weight capacity of the ship that will result in all the packages on the conveyor belt being shipped within `days` days.",
+          "examples": [
+            {
+              "input": "weights = [1,2,3,4,5,6,7,8,9,10], days = 5",
+              "output": "15"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Limit of Balls in a Bag",
+        "url": "https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag/",
+        "difficulty": "Medium",
+        "id": "bs-m-009",
+        "details": {
+          "description": "You are given an integer array `nums` where the `i`th bag contains `nums[i]` balls. You are also given an integer `maxOperations`. You can perform the following operation at most `maxOperations` times: Take any bag of balls and divide it into two new bags with a positive number of balls. Your penalty is the maximum number of balls in a bag. You want to minimize your penalty. Return the minimum possible penalty.",
+          "examples": [
+            {
+              "input": "nums = [9], maxOperations = 2",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Median of Two Sorted Arrays",
+        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+        "difficulty": "Hard",
+        "id": "bs-h-001",
+        "details": {
+          "description": "Given two sorted arrays `nums1` and `nums2` of size `m` and `n` respectively, return the median of the two sorted arrays. The overall run time complexity should be `O(log (m+n))`.",
+          "examples": [
+            {
+              "input": "nums1 = [1,3], nums2 = [2]",
+              "output": "2.00000"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Count of Smaller Numbers After Self",
+        "url": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/",
+        "difficulty": "Hard",
+        "id": "bs-h-002",
+        "details": {
+          "description": "You are given an integer array `nums` and you have to return a new `counts` array. The `counts` array has the property where `counts[i]` is the number of smaller elements to the right of `nums[i]`.",
+          "examples": [
+            {
+              "input": "nums = [5,2,6,1]",
+              "output": "[2,1,1,0]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Max Sum of Rectangle No Larger Than K",
+        "url": "https://leetcode.com/problems/max-sum-of-rectangle-no-larger-than-k/",
+        "difficulty": "Hard",
+        "id": "bs-h-003",
+        "details": {
+          "description": "Given an `m x n` matrix `matrix` and an integer `k`, return the max sum of a rectangle in the matrix such that its sum is no larger than `k`.",
+          "examples": [
+            {
+              "input": "matrix = [[1,0,1],[0,-2,3]], k = 2",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Split Array Largest Sum",
+        "url": "https://leetcode.com/problems/split-array-largest-sum/",
+        "difficulty": "Hard",
+        "id": "bs-h-004",
+        "details": {
+          "description": "Given an array `nums` which consists of non-negative integers and an integer `m`, you can split the array into `m` non-empty continuous subarrays. Write an algorithm to minimize the largest sum among these `m` subarrays.",
+          "examples": [
+            {
+              "input": "nums = [7,2,5,10,8], m = 2",
+              "output": "18"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Shortest Subarray with Sum ≥ K",
+        "url": "https://leetcode.com/problems/shortest-subarray-with-sum-atleast-k/",
+        "difficulty": "Hard",
+        "id": "bs-h-005",
+        "details": {
+          "description": "Return the length of the shortest, non-empty, contiguous subarray of `nums` with a sum of at least `k`. If there is no such subarray, return -1.",
+          "examples": [
+            {
+              "input": "nums = [1], k = 1",
+              "output": "1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}
+
+    

@@ -1,0 +1,710 @@
+
+{
+  "Dynamic Programming": {
+    "Easy": [
+      {
+        "title": "Maximum Subarray",
+        "url": "https://leetcode.com/problems/maximum-subarray/",
+        "difficulty": "Easy",
+        "id": "dp-e-001",
+        "details": {
+          "description": "Given an integer array `nums`, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.",
+          "examples": [
+            {
+              "input": "nums = [-2,1,-3,4,-1,2,1,-5,4]",
+              "output": "6",
+              "explanation": "The subarray [4,-1,2,1] has the largest sum = 6."
+            },
+            {
+              "input": "nums = [1]",
+              "output": "1"
+            },
+            {
+              "input": "nums = [5,4,-1,7,8]",
+              "output": "23",
+              "explanation": "The subarray [5,4,-1,7,8] has the largest sum = 23."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Climbing Stairs",
+        "url": "https://leetcode.com/problems/climbing-stairs",
+        "difficulty": "Easy",
+        "id": "dp-e-002",
+        "details": {
+          "description": "You are climbing a staircase. It takes `n` steps to reach the top. Each time you can either climb 1 or 2 steps. In how many distinct ways can you climb to the top?",
+          "examples": [
+            {
+              "input": "n = 2",
+              "output": "2",
+              "explanation": "There are two ways to climb to the top. 1. 1 step + 1 step 2. 2 steps"
+            },
+            {
+              "input": "n = 3",
+              "output": "3",
+              "explanation": "There are three ways to climb to the top. 1. 1 step + 1 step + 1 step 2. 1 step + 2 steps 3. 2 steps + 1 step"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Divisor Game",
+        "url": "https://leetcode.com/problems/divisor-game/",
+        "difficulty": "Easy",
+        "id": "dp-e-003",
+        "details": {
+          "description": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there is a number `n` on the chalkboard. On each player's turn, that player makes a move consisting of: Choosing any `x` with `0 < x < n` and `n % x == 0`. Replacing the number `n` on the chalkboard with `n - x`. If a player cannot make a move, they lose the game. Return `true` if and only if Alice wins the game, assuming both players play optimally.",
+          "examples": [
+            {
+              "input": "n = 2",
+              "output": "true",
+              "explanation": "Alice chooses 1, and Bob has no more moves."
+            },
+            {
+              "input": "n = 3",
+              "output": "false",
+              "explanation": "Alice chooses 1, Bob chooses 1, and Alice has no more moves."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Counting Bits",
+        "url": "https://leetcode.com/problems/counting-bits/",
+        "difficulty": "Easy",
+        "id": "dp-e-004",
+        "details": {
+          "description": "Given an integer `n`, return an array `ans` of length `n + 1` such that for each `i` (`0 <= i <= n`), `ans[i]` is the number of 1's in the binary representation of `i`.",
+          "examples": [
+            {
+              "input": "n = 2",
+              "output": "[0,1,1]",
+              "explanation": "0 --> 0, 1 --> 1, 2 --> 10"
+            },
+            {
+              "input": "n = 5",
+              "output": "[0,1,1,2,1,2]",
+              "explanation": "0 --> 0, 1 --> 1, 2 --> 10, 3 --> 11, 4 --> 100, 5 --> 101"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Medium": [
+      {
+        "title": "Decode Ways",
+        "url": "https://leetcode.com/problems/decode-ways/",
+        "difficulty": "Medium",
+        "id": "dp-m-001",
+        "details": {
+          "description": "A message containing letters from A-Z can be encoded into numbers using the following mapping: 'A' -> 1, 'B' -> 2, ..., 'Z' -> 26. To decode an encoded message, all the digits must be grouped then mapped back into letters using the reverse of the mapping above (there may be multiple ways). Given a string `s` containing only digits, return the number of ways to decode it.",
+          "examples": [
+            {
+              "input": "s = \"12\"",
+              "output": "2",
+              "explanation": "\"12\" could be decoded as \"AB\" (1 2) or \"L\" (12)."
+            },
+            {
+              "input": "s = \"226\"",
+              "output": "3",
+              "explanation": "\"226\" could be decoded as \"BZ\" (2 26), \"VF\" (22 6), or \"BBF\" (2 2 6)."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Word Break",
+        "url": "https://leetcode.com/problems/word-break/",
+        "difficulty": "Medium",
+        "id": "dp-m-002",
+        "details": {
+          "description": "Given a string `s` and a dictionary of strings `wordDict`, return `true` if `s` can be segmented into a space-separated sequence of one or more dictionary words. Note that the same word in the dictionary may be reused multiple times in the segmentation.",
+          "examples": [
+            {
+              "input": "s = \"leetcode\", wordDict = [\"leet\",\"code\"]",
+              "output": "true",
+              "explanation": "Return true because \"leetcode\" can be segmented as \"leet code\"."
+            },
+            {
+              "input": "s = \"applepenapple\", wordDict = [\"apple\",\"pen\"]",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Delete And Earn",
+        "url": "https://leetcode.com/problems/delete-and-earn/",
+        "difficulty": "Medium",
+        "id": "dp-m-003",
+        "details": {
+          "description": "You are given an integer array `nums`. You want to maximize the number of points you get by performing the following operation any number of times: Pick any `nums[i]` and delete it to earn `nums[i]` points. Afterwards, you must delete every element equal to `nums[i] - 1` and every element equal to `nums[i] + 1`. Return the maximum number of points you can earn by applying the above operation some number of times.",
+          "examples": [
+            {
+              "input": "nums = [3,4,2]",
+              "output": "6",
+              "explanation": "Delete 4 to earn 4 points, consequently 3 is also deleted. Then, delete 2 to earn 2 points. 4 + 2 = 6."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Maximal Square",
+        "url": "https://leetcode.com/problems/maximal-square/",
+        "difficulty": "Medium",
+        "id": "dp-m-004",
+        "details": {
+          "description": "Given an `m x n` binary matrix filled with 0's and 1's, find the largest square containing only 1's and return its area.",
+          "examples": [
+            {
+              "input": "matrix = [[\"1\",\"0\",\"1\",\"0\",\"0\"],[\"1\",\"0\",\"1\",\"1\",\"1\"],[\"1\",\"1\",\"1\",\"1\",\"1\"],[\"1\",\"0\",\"0\",\"1\",\"0\"]]",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Coin Change",
+        "url": "https://leetcode.com/problems/coin-change/",
+        "difficulty": "Medium",
+        "id": "dp-m-005",
+        "details": {
+          "description": "You are given an integer array `coins` representing coins of different denominations and an integer `amount` representing a total amount of money. Return the fewest number of coins that you need to make up that amount. If that amount of money cannot be made up by any combination of the coins, return -1.",
+          "examples": [
+            {
+              "input": "coins = [1,2,5], amount = 11",
+              "output": "3",
+              "explanation": "11 = 5 + 5 + 1"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Maximum Product Subarray",
+        "url": "https://leetcode.com/problems/maximum-product-subarray/",
+        "difficulty": "Medium",
+        "id": "dp-m-006",
+        "details": {
+          "description": "Given an integer array `nums`, find a contiguous non-empty subarray within the array that has the largest product, and return the product.",
+          "examples": [
+            {
+              "input": "nums = [2,3,-2,4]",
+              "output": "6",
+              "explanation": "[2,3] has the largest product 6."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Maximum Length Of Repeated Subarray",
+        "url": "https://leetcode.com/problems/maximum-length-of-repeatedsubarray/",
+        "difficulty": "Medium",
+        "id": "dp-m-007",
+        "details": {
+          "description": "Given two integer arrays `nums1` and `nums2`, return the maximum length of a subarray that appears in both arrays.",
+          "examples": [
+            {
+              "input": "nums1 = [1,2,3,2,1], nums2 = [3,2,1,4,7]",
+              "output": "3",
+              "explanation": "The repeated subarray with maximum length is [3,2,1]."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Palindromic Substrings",
+        "url": "https://leetcode.com/problems/palindromic-substrings/",
+        "difficulty": "Medium",
+        "id": "dp-m-008",
+        "details": {
+          "description": "Given a string `s`, return the number of palindromic substrings in it. A string is a palindrome when it reads the same backward as forward. A substring is a contiguous sequence of characters within the string.",
+          "examples": [
+            {
+              "input": "s = \"abc\"",
+              "output": "3",
+              "explanation": "Three palindromic substrings: \"a\", \"b\", \"c\"."
+            },
+            {
+              "input": "s = \"aaa\"",
+              "output": "6",
+              "explanation": "Six palindromic substrings: \"a\", \"a\", \"a\", \"aa\", \"aa\", \"aaa\"."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "House Robber",
+        "url": "https://leetcode.com/problems/house-robber/",
+        "difficulty": "Medium",
+        "id": "dp-m-009",
+        "details": {
+          "description": "You are a professional robber planning to rob houses along a street. Each house has a certain amount of money stashed, the only constraint stopping you from robbing each of them is that adjacent houses have security systems connected and it will automatically contact the police if two adjacent houses were broken into on the same night. Given an integer array `nums` representing the amount of money of each house, return the maximum amount of money you can rob tonight without alerting the police.",
+          "examples": [
+            {
+              "input": "nums = [1,2,3,1]",
+              "output": "4",
+              "explanation": "Rob house 1 (money = 1) and then rob house 3 (money = 3). Total amount you can rob = 1 + 3 = 4."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Continuous Subarray Sum",
+        "url": "https://leetcode.com/problems/continuous-subarray-sum/",
+        "difficulty": "Medium",
+        "id": "dp-m-010",
+        "details": {
+          "description": "Given an integer array nums and an integer k, return true if nums has a continuous subarray of size at least two whose elements sum up to a multiple of k, or false otherwise. An integer x is a multiple of k if there exists an integer n such that x = n * k. 0 is always a multiple of k.",
+          "examples": [
+            {
+              "input": "nums = [23,2,4,6,7], k = 6",
+              "output": "true",
+              "explanation": "The subarray [2, 4] sums to 6 which is a multiple of 6."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Knight Dialer",
+        "url": "https://leetcode.com/problems/knight-dialer/",
+        "difficulty": "Medium",
+        "id": "dp-m-011",
+        "details": {
+          "description": "The chess knight has a unique movement, it may move two squares vertically and one square horizontally, or two squares horizontally and one square vertically (with both forming the shape of an L). Given an integer n, return how many distinct phone numbers of length n we can dial.",
+          "examples": [
+            {
+              "input": "n = 1",
+              "output": "10"
+            },
+            {
+              "input": "n = 2",
+              "output": "20"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Longest Increasing Subsequence",
+        "url": "https://leetcode.com/problems/longest-increasingsubsequence/",
+        "difficulty": "Medium",
+        "id": "dp-m-012",
+        "details": {
+          "description": "Given an integer array nums, return the length of the longest strictly increasing subsequence.",
+          "examples": [
+            {
+              "input": "nums = [10,9,2,5,3,7,101,18]",
+              "output": "4",
+              "explanation": "The longest increasing subsequence is [2,3,7,101], therefore the length is 4."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Unique Paths",
+        "url": "https://leetcode.com/problems/unique-paths/",
+        "difficulty": "Medium",
+        "id": "dp-m-013",
+        "details": {
+          "description": "There is a robot on an m x n grid. The robot is initially located at the top-left corner (i.e., grid[0][0]). The robot tries to move to the bottom-right corner (i.e., grid[m - 1][n - 1]). The robot can only move either down or right at any point in time. Given the two integers m and n, return the number of possible unique paths that the robot can take to reach the bottom-right corner.",
+          "examples": [
+            {
+              "input": "m = 3, n = 7",
+              "output": "28"
+            },
+            {
+              "input": "m = 3, n = 2",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Count Square Submatrices With All Ones",
+        "url": "https://leetcode.com/problems/count-square-submatriceswith-all-ones/",
+        "difficulty": "Medium",
+        "id": "dp-m-014",
+        "details": {
+          "description": "Given a m * n matrix of ones and zeros, return how many square submatrices have all ones.",
+          "examples": [
+            {
+              "input": "matrix = [ [0,1,1,1], [1,1,1,1], [0,1,1,1] ]",
+              "output": "15",
+              "explanation": "There are 10 squares of side 1. There are 4 squares of side 2. There is 1 square of side 3. Total number of squares = 10 + 4 + 1 = 15."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Range Sum Query 2D Immutable",
+        "url": "https://leetcode.com/problems/range-sum-query-2dimmutable/",
+        "difficulty": "Medium",
+        "id": "dp-m-015",
+        "details": {
+          "description": "Given a 2D matrix matrix, handle multiple queries of the following type: Calculate the sum of the elements of matrix inside the rectangle defined by its upper left corner (row1, col1) and lower right corner (row2, col2).",
+          "examples": [
+            {
+              "input": "[\"NumMatrix\", \"sumRegion\", \"sumRegion\", \"sumRegion\"] [[[[3, 0, 1, 4, 2], [5, 6, 3, 2, 1], [1, 2, 0, 1, 5], [4, 1, 0, 1, 7], [1, 0, 3, 0, 5]]], [2, 1, 4, 3], [1, 1, 2, 2], [1, 2, 2, 4]]",
+              "output": "[null, 8, 11, 12]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Longest Arithmetic Subsequence",
+        "url": "https://leetcode.com/problems/longest-arithmeticsubsequence/",
+        "difficulty": "Medium",
+        "id": "dp-m-016",
+        "details": {
+          "description": "Given an array `nums` of integers, return the length of the longest arithmetic subsequence in `nums`.",
+          "examples": [
+            {
+              "input": "nums = [3,6,9,12]",
+              "output": "4",
+              "explanation": "The whole array is an arithmetic sequence with steps of 3."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Trapping Rain Water",
+        "url": "https://leetcode.com/problems/trapping-rain-water/",
+        "difficulty": "Hard",
+        "id": "dp-h-001",
+        "details": {
+          "description": "Given `n` non-negative integers representing an elevation map where the width of each bar is 1, compute how much water it can trap after raining.",
+          "examples": [
+            {
+              "input": "height = [0,1,0,2,1,0,1,3,2,1,2,1]",
+              "output": "6"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Word Break II",
+        "url": "https://leetcode.com/problems/word-break-ii/",
+        "difficulty": "Hard",
+        "id": "dp-h-002",
+        "details": {
+          "description": "Given a string `s` and a dictionary of strings `wordDict`, add spaces in `s` to construct a sentence where each word is a valid dictionary word. Return all such possible sentences in any order.",
+          "examples": [
+            {
+              "input": "s = \"catsanddog\", wordDict = [\"cat\",\"cats\",\"and\",\"sand\",\"dog\"]",
+              "output": "[\"cats and dog\",\"cat sand dog\"]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Regular Expression Matching",
+        "url": "https://leetcode.com/problems/regular-expression-matching/",
+        "difficulty": "Hard",
+        "id": "dp-h-003",
+        "details": {
+          "description": "Given an input string `s` and a pattern `p`, implement regular expression matching with support for '.' and '*' where '.' matches any single character and '*' matches zero or more of the preceding element.",
+          "examples": [
+            {
+              "input": "s = \"aa\", p = \"a*\"",
+              "output": "true",
+              "explanation": "'*' means zero or more of the preceding element, 'a'. Therefore, by repeating 'a' once, it becomes \"aa\"."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Maximal Rectangle",
+        "url": "https://leetcode.com/problems/maximal-rectangle/",
+        "difficulty": "Hard",
+        "id": "dp-h-004",
+        "details": {
+          "description": "Given a `m x n` binary matrix filled with 0's and 1's, find the largest rectangle containing only 1's and return its area.",
+          "examples": [
+            {
+              "input": "matrix = [[\"1\",\"0\",\"1\",\"0\",\"0\"],[\"1\",\"0\",\"1\",\"1\",\"1\"],[\"1\",\"1\",\"1\",\"1\",\"1\"],[\"1\",\"0\",\"0\",\"1\",\"0\"]]",
+              "output": "6"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Longest Valid Parentheses",
+        "url": "https://leetcode.com/problems/longest-valid-parentheses/",
+        "difficulty": "Hard",
+        "id": "dp-h-005",
+        "details": {
+          "description": "Given a string containing just the characters '(' and ')', find the length of the longest valid (well-formed) parentheses substring.",
+          "examples": [
+            {
+              "input": "s = \"(()\"",
+              "output": "2",
+              "explanation": "The longest valid parentheses substring is \"()\"."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Edit Distance",
+        "url": "https://leetcode.com/problems/edit-distance/",
+        "difficulty": "Hard",
+        "id": "dp-h-006",
+        "details": {
+          "description": "Given two strings `word1` and `word2`, return the minimum number of operations required to convert `word1` to `word2`. You have the following three operations permitted on a word: Insert a character, Delete a character, Replace a character.",
+          "examples": [
+            {
+              "input": "word1 = \"horse\", word2 = \"ros\"",
+              "output": "3",
+              "explanation": "horse -> rorse (replace 'h' with 'r'), rorse -> rose (remove 'r'), rose -> ros (remove 'e')"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Difficulty of a Job Schedule",
+        "url": "https://leetcode.com/problems/minimum-difficulty-of-a-jobschedule/",
+        "difficulty": "Hard",
+        "id": "dp-h-007",
+        "details": {
+          "description": "You have a list of jobs `jobDifficulty` and a number of days `d`. You have to schedule at least one job for each day. The difficulty of a day is the maximum difficulty of a job done in that day. The total difficulty is the sum of difficulties of each day. Find the minimum total difficulty.",
+          "examples": [
+            {
+              "input": "jobDifficulty = [6,5,4,3,2,1], d = 2",
+              "output": "7",
+              "explanation": "First day: [6,5,4,3,2] max difficulty = 6. Second day: [1] max difficulty = 1. Total = 7"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Frog Jump",
+        "url": "https://leetcode.com/problems/frog-jump/",
+        "difficulty": "Hard",
+        "id": "dp-h-008",
+        "details": {
+          "description": "A frog is crossing a river. The river is divided into some number of units, and at each unit, there may or may not exist a stone. The frog can jump on a stone, but it must not jump into the water. Given a list of stones' positions (in units) in sorted ascending order, determine if the frog can cross the river by landing on the last stone.",
+          "examples": [
+            {
+              "input": "stones = [0,1,3,5,6,8,12,17]",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Best Time To Buy And Sell Stock IV",
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sellstock-iv/",
+        "difficulty": "Hard",
+        "id": "dp-h-009",
+        "details": {
+          "description": "You are given an integer array `prices` where `prices[i]` is the price of a given stock on the `i`th day, and an integer `k`. Find the maximum profit you can achieve. You may complete at most `k` transactions.",
+          "examples": [
+            {
+              "input": "k = 2, prices = [2,4,1]",
+              "output": "2",
+              "explanation": "Buy on day 1 (price = 2) and sell on day 2 (price = 4), profit = 4-2 = 2."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Burst Balloons",
+        "url": "https://leetcode.com/problems/burst-balloons/",
+        "difficulty": "Hard",
+        "id": "dp-h-010",
+        "details": {
+          "description": "You are given `n` balloons, indexed from 0 to n - 1. Each balloon is painted with a number on it represented by an array `nums`. You are asked to burst all the balloons. If you burst the `i`th balloon, you will get `nums[i-1] * nums[i] * nums[i+1]` coins. If `i-1` or `i+1` goes out of bounds of the array, then treat it as if there is a balloon with a 1 painted on it. Return the maximum coins you can collect by bursting the balloons wisely.",
+          "examples": [
+            {
+              "input": "nums = [3,1,5,8]",
+              "output": "167"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Cost To Merge Stones",
+        "url": "https://leetcode.com/problems/minimum-cost-to-mergestones/",
+        "difficulty": "Hard",
+        "id": "dp-h-011",
+        "details": {
+          "description": "There are `N` piles of stones arranged in a row. The `i`-th pile has `stones[i]` stones. A move consists of merging exactly `K` consecutive piles into one pile, and the cost of this move is equal to the total number of stones in these `K` piles. Find the minimum cost to merge all the piles of stones into one pile. If it is impossible, return -1.",
+          "examples": [
+            {
+              "input": "stones = [3,2,4,1], K = 2",
+              "output": "20"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Insertion Steps To Make A String Palindrome",
+        "url": "https://leetcode.com/problems/minimum-insertion-steps-tomake-a-string-palindrome/",
+        "difficulty": "Hard",
+        "id": "dp-h-012",
+        "details": {
+          "description": "Given a string `s`. In one step you can insert any character at any index of the string. Return the minimum number of steps to make `s` palindrome.",
+          "examples": [
+            {
+              "input": "s = \"mbadm\"",
+              "output": "2",
+              "explanation": "String can be \"mbdadbm\" or \"mdbabdm\"."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Super Egg Drop",
+        "url": "https://leetcode.com/problems/super-egg-drop/",
+        "difficulty": "Hard",
+        "id": "dp-h-013",
+        "details": {
+          "description": "You are given `k` identical eggs and you have access to a building with `n` floors labeled from 1 to `n`. You wish to find the highest floor `f` (0 <= f <= n) from which an egg will not break upon dropping. Find the minimum number of moves that you need to determine with certainty what the value of `f` is.",
+          "examples": [
+            {
+              "input": "k = 1, n = 2",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Count Different Palindromic Subsequences",
+        "url": "https://leetcode.com/problems/count-different-palindromicsubsequences/",
+        "difficulty": "Hard",
+        "id": "dp-h-014",
+        "details": {
+          "description": "Given a string `s`, return the number of different non-empty palindromic subsequences in `s`.",
+          "examples": [
+            {
+              "input": "s = \"bccb\"",
+              "output": "6",
+              "explanation": "The 6 different non-empty palindromic subsequences are 'b', 'c', 'bb', 'cc', 'bcb', 'bccb'."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Cost To Cut A Stick",
+        "url": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/",
+        "difficulty": "Hard",
+        "id": "dp-h-015",
+        "details": {
+          "description": "Given a wooden stick of length `n` units. The stick is labelled from 0 to `n`. You are given an integer array `cuts` where `cuts[i]` denotes a position you should perform a cut. You should perform the cuts in order, but you can change the order of the cuts. The cost of one cut is the length of the stick to be cut. Return the minimum total cost to cut the stick.",
+          "examples": [
+            {
+              "input": "n = 7, cuts = [1,3,4,5]",
+              "output": "16"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}

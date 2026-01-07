@@ -1,0 +1,328 @@
+
+{
+  "Heap": {
+    "Easy": [],
+    "Medium": [
+      {
+        "title": "K Closest Points to Origin",
+        "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+        "difficulty": "Medium",
+        "id": "heap-m-001",
+        "details": {
+          "description": "Given an array of `points` where `points[i] = [xi, yi]` represents a point on the X-Y plane and an integer `k`, return the `k` closest points to the origin `(0, 0)`. The distance between two points on the X-Y plane is the Euclidean distance (i.e., `√(x1 - x2)^2 + (y1 - y2)^2`). You may return the answer in any order. The answer is guaranteed to be unique (except for the order that it is in).",
+          "examples": [
+            {
+              "input": "points = [[1,3],[-2,2]], k = 1",
+              "output": "[[-2,2]]"
+            },
+            {
+              "input": "points = [[3,3],[5,-1],[-2,4]], k = 2",
+              "output": "[[3,3],[-2,4]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Kth Largest Element in an Array",
+        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+        "difficulty": "Medium",
+        "id": "heap-m-002",
+        "details": {
+          "description": "Given an integer array `nums` and an integer `k`, return the `k`th largest element in the array. Note that it is the `k`th largest element in the sorted order, not the `k`th distinct element.",
+          "examples": [
+            {
+              "input": "nums = [3,2,1,5,6,4], k = 2",
+              "output": "5"
+            },
+            {
+              "input": "nums = [3,2,3,1,2,4,5,5,6], k = 4",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Reorganize String",
+        "url": "https://leetcode.com/problems/reorganize-string/",
+        "difficulty": "Medium",
+        "id": "heap-m-003",
+        "details": {
+          "description": "Given a string `s`, rearrange the characters of `s` so that any two adjacent characters are not the same. Return any possible rearrangement of `s` or return `\"\"` if not possible.",
+          "examples": [
+            {
+              "input": "s = \"aab\"",
+              "output": "\"aba\""
+            },
+            {
+              "input": "s = \"aaab\"",
+              "output": "\"\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Furthest Building You Can Reach",
+        "url": "https://leetcode.com/problems/furthest-building-you-can-reach/",
+        "difficulty": "Medium",
+        "id": "heap-m-004",
+        "details": {
+          "description": "You are given an integer array `heights` representing the heights of buildings, some `bricks`, and some `ladders`. You start your journey from building 0 and move to the next building by possibly using bricks or a ladder. While moving from building `i` to building `i+1` (0-indexed), if the current building's height is greater than or equal to the next building's height, you do not need a ladder or bricks. If the current building's height is less than the next building's height, you can either use one ladder or `(h[i+1] - h[i])` bricks. Return the furthest building index (0-indexed) you can reach if you use the given ladders and bricks optimally.",
+          "examples": [
+            {
+              "input": "heights = [4,2,7,6,9,14,12], bricks = 5, ladders = 1",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Kth Smallest Element in a Sorted Matrix",
+        "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+        "difficulty": "Medium",
+        "id": "heap-m-005",
+        "details": {
+          "description": "Given an `n x n` matrix where each of the rows and columns is sorted in ascending order, return the `k`th smallest element in the matrix. Note that it is the `k`th smallest element in the sorted order, not the `k`th distinct element.",
+          "examples": [
+            {
+              "input": "matrix = [[1,5,9],[10,11,13],[12,13,15]], k = 8",
+              "output": "13"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Cheapest Flights Within K Stops",
+        "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+        "difficulty": "Medium",
+        "id": "heap-m-006",
+        "details": {
+          "description": "There are `n` cities connected by some number of flights. You are given an array `flights` where `flights[i] = [from_i, to_i, price_i]` indicates that there is a flight from city `from_i` to city `to_i` with cost `price_i`. You are also given three integers `src`, `dst`, and `k`, return the cheapest price from `src` to `dst` with at most `k` stops. If there is no such route, return -1.",
+          "examples": [
+            {
+              "input": "n = 4, flights = [[0,1,100],[1,2,100],[2,0,100],[1,3,600],[2,3,200]], src = 0, dst = 3, k = 1",
+              "output": "700"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Find the Most Competitive Subsequence",
+        "url": "https://leetcode.com/problems/find-the-most-competitive-subsequence/",
+        "difficulty": "Medium",
+        "id": "heap-m-007",
+        "details": {
+          "description": "Given an integer array `nums` and a positive integer `k`, return the most competitive subsequence of `nums` of size `k`. An array's subsequence is a resulting sequence obtained by erasing some (possibly zero) elements from the array. We define that a subsequence `a` is more competitive than a subsequence `b` (of the same length) if at the first position where `a` and `b` differ, subsequence `a` has a number less than the corresponding number in `b`.",
+          "examples": [
+            {
+              "input": "nums = [3,5,2,6], k = 2",
+              "output": "[2,6]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Ugly Number II",
+        "url": "https://leetcode.com/problems/ugly-number-ii/",
+        "difficulty": "Medium",
+        "id": "heap-m-008",
+        "details": {
+          "description": "An ugly number is a positive integer whose prime factors are limited to 2, 3, and 5. Given an integer `n`, return the `n`th ugly number.",
+          "examples": [
+            {
+              "input": "n = 10",
+              "output": "12"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Merge k Sorted Lists",
+        "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+        "difficulty": "Hard",
+        "id": "heap-h-001",
+        "details": {
+          "description": "You are given an array of `k` linked-lists `lists`, each linked-list is sorted in ascending order. Merge all the linked-lists into one sorted linked-list and return it.",
+          "examples": [
+            {
+              "input": "lists = [[1,4,5],[1,3,4],[2,6]]",
+              "output": "[1,1,2,3,4,4,5,6]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Sliding Window Maximum",
+        "url": "https://leetcode.com/problems/sliding-window-maximum/",
+        "difficulty": "Hard",
+        "id": "heap-h-002",
+        "details": {
+          "description": "You are given an array of integers `nums`, there is a sliding window of size `k` which is moving from the very left of the array to the very right. You can only see the `k` numbers in the window. Each time the sliding window moves right by one position. Return the max sliding window.",
+          "examples": [
+            {
+              "input": "nums = [1,3,-1,-3,5,3,6,7], k = 3",
+              "output": "[3,3,5,5,6,7]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "The Skyline Problem",
+        "url": "https://leetcode.com/problems/the-skyline-problem/",
+        "difficulty": "Hard",
+        "id": "heap-h-003",
+        "details": {
+          "description": "A city's skyline is the outer contour of the silhouette formed by all the buildings in that city when viewed from a distance. Given the locations and heights of all the buildings, return the skyline formed by these buildings collectively. The geometric information of each building is given in the array `buildings` where `buildings[i] = [left_i, right_i, height_i]`.",
+          "examples": [
+            {
+              "input": "buildings = [[2,9,10],[3,7,15],[5,12,12],[15,20,10],[19,24,8]]",
+              "output": "[[2,10],[3,15],[7,12],[12,0],[15,10],[20,8],[24,0]]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Trapping Rain Water II",
+        "url": "https://leetcode.com/problems/trapping-rain-water-ii/",
+        "difficulty": "Hard",
+        "id": "heap-h-004",
+        "details": {
+          "description": "Given an `m x n` integer matrix `heightMap` representing the height of each unit cell in a 2D elevation map, return the volume of water it can trap after raining.",
+          "examples": [
+            {
+              "input": "heightMap = [[1,4,3,1,3,2],[3,2,1,3,2,4],[2,3,3,2,3,1]]",
+              "output": "4"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Number of Refueling Stops",
+        "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops/",
+        "difficulty": "Hard",
+        "id": "heap-h-005",
+        "details": {
+          "description": "A car travels from a starting position to a destination which is `target` miles east of the starting position. Along the way, there are gas stations. Each `station[i]` represents a gas station that is `station[i][0]` miles east of the starting position, and has `station[i][1]` liters of gas. The car starts with an infinite tank of gas, which is initially empty. It uses 1 liter of gas per 1 mile that it drives. When the car reaches a gas station, it may stop and refuel, transferring all the gas from the station into the car. Return the minimum number of refueling stops the car must make to reach its destination. If it cannot reach the destination, return -1.",
+          "examples": [
+            {
+              "input": "target = 100, startFuel = 10, stations = [[10,60],[20,30],[30,30],[60,40]]",
+              "output": "2"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Swim in Rising Water",
+        "url": "https://leetcode.com/problems/swim-in-rising-water/",
+        "difficulty": "Hard",
+        "id": "heap-h-006",
+        "details": {
+          "description": "You are given an `n x n` integer matrix `grid` where `grid[i][j]` represents the elevation at that point `(i, j)`. You are at the top-left corner `(0, 0)`, and you want to reach the bottom-right corner `(n - 1, n - 1)`. You can swim from a square to any of its four directionally adjacent squares. You cannot swim outside the grid boundaries. Return the least time until you can reach the bottom-right corner. The time taken is the maximum elevation of water during your path.",
+          "examples": [
+            {
+              "input": "grid = [[0,2],[1,3]]",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Shortest Path to Get All Keys",
+        "url": "https://leetcode.com/problems/shortest-path-to-get-all-keys/",
+        "difficulty": "Hard",
+        "id": "heap-h-007",
+        "details": {
+          "description": "You are given an `m x n` grid `grid` where: `'.' is an empty cell. `'#' is a wall. `'@' is the starting point. Lowercase letters represent keys. Uppercase letters represent locks. You start at the starting point and one move consists of walking one space in one of the four cardinal directions. You cannot walk into a wall. If you walk over a key, you can pick it up. You can only walk over a lock if you have the corresponding key. For some `1 <= k <= 6`, there is exactly one lowercase and one uppercase letter of the first `k` letters of the English alphabet in the grid. In other words, there is one key for each lock, and one lock for each key. The letters are chosen from 'a' through 'f' and 'A' through 'F'. Return the lowest number of moves to acquire all keys. If it is impossible, return -1.",
+          "examples": [
+            {
+              "input": "grid = [\"@.a..\",\"###.#\",\"b.A.B\"]",
+              "output": "8"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Cost to Hire K Workers",
+        "url": "https://leetcode.com/problems/minimum-cost-to-hire-k-workers/",
+        "difficulty": "Hard",
+        "id": "heap-h-008",
+        "details": {
+          "description": "There are `n` workers. You are given two integer arrays `quality` and `wage` where `quality[i]` is the quality of the `i`th worker and `wage[i]` is the minimum wage expectation of the `i`th worker. We want to hire exactly `k` workers to form a paid group. To hire a group of `k` workers, we must pay them according to the following rules: Every worker in the paid group must be paid at least their minimum wage expectation. In the group, each worker's pay must be directly proportional to their quality. This means if a worker's quality is `q1` and they are paid `p1`, and another worker's quality is `q2` and they are paid `p2`, then `p1/q1 = p2/q2`. Return the least amount of money needed to form a paid group satisfying the above conditions. Answers within 10^-5 of the actual answer will be accepted.",
+          "examples": [
+            {
+              "input": "quality = [10,20,5], wage = [70,50,30], k = 2",
+              "output": "105.00000"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "K-th Smallest Prime Fraction",
+        "url": "https://leetcode.com/problems/k-th-smallest-prime-fraction/",
+        "difficulty": "Hard",
+        "id": "heap-h-009",
+        "details": {
+          "description": "You are given a sorted integer array `arr` containing `1` and prime numbers, where all the integers of `arr` are unique. You are also given an integer `k`. For every `i` and `j` where `0 <= i < j < arr.length`, we consider the fraction `arr[i] / arr[j]`. Return the `k`th smallest fraction considered. Return your answer as an array of two integers of size `2`, where `answer[0] == arr[i]` and `answer[1] == arr[j]`.",
+          "examples": [
+            {
+              "input": "arr = [1,2,3,5], k = 3",
+              "output": "[2,5]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}

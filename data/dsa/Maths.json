@@ -1,0 +1,438 @@
+
+{
+  "Maths": {
+    "Easy": [
+      {
+        "title": "Reverse Integer",
+        "url": "https://leetcode.com/problems/reverse-integer/",
+        "difficulty": "Easy",
+        "id": "math-e-001",
+        "details": {
+          "description": "Given a signed 32-bit integer x, return x with its digits reversed. If reversing x causes the value to go outside the signed 32-bit integer range [-2^31, 2^31 - 1], then return 0.",
+          "examples": [
+            {
+              "input": "x = 123",
+              "output": "321"
+            },
+            {
+              "input": "x = -123",
+              "output": "-321"
+            },
+            {
+              "input": "x = 120",
+              "output": "21"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Add Binary",
+        "url": "https://leetcode.com/problems/add-binary/",
+        "difficulty": "Easy",
+        "id": "math-e-002",
+        "details": {
+          "description": "Given two binary strings a and b, return their sum as a binary string.",
+          "examples": [
+            {
+              "input": "a = \"11\", b = \"1\"",
+              "output": "\"100\""
+            },
+            {
+              "input": "a = \"1010\", b = \"1011\"",
+              "output": "\"10101\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Palindrome Number",
+        "url": "https://leetcode.com/problems/palindrome-number/",
+        "difficulty": "Easy",
+        "id": "math-e-003",
+        "details": {
+          "description": "Given an integer x, return true if x is a palindrome, and false otherwise.",
+          "examples": [
+            {
+              "input": "x = 121",
+              "output": "true",
+              "explanation": "121 reads as 121 from left to right and from right to left."
+            },
+            {
+              "input": "x = -121",
+              "output": "false",
+              "explanation": "From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome."
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Minimum Moves to Equal Array Elements",
+        "url": "https://leetcode.com/problems/minimum-moves-to-equalarray-elements/",
+        "difficulty": "Easy",
+        "id": "math-e-004",
+        "details": {
+          "description": "Given an integer array nums of size n, return the minimum number of moves required to make all array elements equal. In one move, you can increment n - 1 elements of the array by 1.",
+          "examples": [
+            {
+              "input": "nums = [1,2,3]",
+              "output": "3",
+              "explanation": "Only three moves are needed (remember that each move increments two elements): [1,2,3]  =>  [2,3,3]  =>  [3,4,3]  =>  [4,4,4]"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Happy Number",
+        "url": "https://leetcode.com/problems/happy-number/",
+        "difficulty": "Easy",
+        "id": "math-e-005",
+        "details": {
+          "description": "Write an algorithm to determine if a number n is happy. A happy number is a number defined by the following process: Starting with any positive integer, replace the number by the sum of the squares of its digits. Repeat the process until the number equals 1 (where it will stay), or it loops endlessly in a cycle which does not include 1. Those numbers for which this process ends in 1 are happy.",
+          "examples": [
+            {
+              "input": "n = 19",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Excel Sheet Column Title",
+        "url": "https://leetcode.com/problems/excel-sheet-column-title/",
+        "difficulty": "Easy",
+        "id": "math-e-006",
+        "details": {
+          "description": "Given an integer columnNumber, return its corresponding column title as it appears in an Excel sheet.",
+          "examples": [
+            {
+              "input": "columnNumber = 1",
+              "output": "\"A\""
+            },
+            {
+              "input": "columnNumber = 28",
+              "output": "\"AB\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Missing Number",
+        "url": "https://leetcode.com/problems/missing-number/",
+        "difficulty": "Easy",
+        "id": "math-e-007",
+        "details": {
+          "description": "Given an array nums containing n distinct numbers in the range [0, n], return the only number in the range that is missing from the array.",
+          "examples": [
+            {
+              "input": "nums = [3,0,1]",
+              "output": "2"
+            },
+            {
+              "input": "nums = [9,6,4,2,3,5,7,0,1]",
+              "output": "8"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Maximum Product of Three Numbers",
+        "url": "https://leetcode.com/problems/maximum-product-of-threenumbers/",
+        "difficulty": "Easy",
+        "id": "math-e-008",
+        "details": {
+          "description": "Given an integer array nums, find three numbers whose product is maximum and return the maximum product.",
+          "examples": [
+            {
+              "input": "nums = [1,2,3]",
+              "output": "6"
+            },
+            {
+              "input": "nums = [1,2,3,4]",
+              "output": "24"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Power of Two",
+        "url": "https://leetcode.com/problems/power-of-two/",
+        "difficulty": "Easy",
+        "id": "math-e-009",
+        "details": {
+          "description": "Given an integer n, return true if it is a power of two. Otherwise, return false. An integer n is a power of two, if there exists an integer x such that n == 2^x.",
+          "examples": [
+            {
+              "input": "n = 1",
+              "output": "true"
+            },
+            {
+              "input": "n = 16",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Medium": [
+      {
+        "title": "Encode and Decode TinyURL",
+        "url": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+        "difficulty": "Medium",
+        "id": "math-m-001",
+        "details": {
+          "description": "TinyURL is a URL shortening service where you enter a URL such as `https://leetcode.com/problems/design-tinyurl` and it returns a short URL such as `http://tinyurl.com/4e9iAk`. Design a class to encode a URL and decode a tiny URL.",
+          "examples": [
+            {
+              "input": "url = \"https://leetcode.com/problems/design-tinyurl\"",
+              "output": "\"http://tinyurl.com/4e9iAk\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "String to Integer (ATOI)",
+        "url": "https://leetcode.com/problems/string-to-integer-atoi/",
+        "difficulty": "Medium",
+        "id": "math-m-002",
+        "details": {
+          "description": "Implement the myAtoi(string s) function, which converts a string to a 32-bit signed integer (similar to C/C++'s atoi function).",
+          "examples": [
+            {
+              "input": "s = \"42\"",
+              "output": "42"
+            },
+            {
+              "input": "s = \"   -42\"",
+              "output": "-42"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Multiply Strings",
+        "url": "https://leetcode.com/problems/multiply-strings/",
+        "difficulty": "Medium",
+        "id": "math-m-003",
+        "details": {
+          "description": "Given two non-negative integers num1 and num2 represented as strings, return the product of num1 and num2, also represented as a string.",
+          "examples": [
+            {
+              "input": "num1 = \"2\", num2 = \"3\"",
+              "output": "\"6\""
+            },
+            {
+              "input": "num1 = \"123\", num2 = \"456\"",
+              "output": "\"56088\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Angle Between Hands of a Clock",
+        "url": "https://leetcode.com/problems/angle-between-hands-of-aclock/",
+        "difficulty": "Medium",
+        "id": "math-m-004",
+        "details": {
+          "description": "Given two numbers, hour and minutes, return the smaller angle (in degrees) formed between the hour and the minute hand.",
+          "examples": [
+            {
+              "input": "hour = 12, minutes = 30",
+              "output": "165"
+            },
+            {
+              "input": "hour = 3, minutes = 30",
+              "output": "75"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Integer Break",
+        "url": "https://leetcode.com/problems/integer-break/",
+        "difficulty": "Medium",
+        "id": "math-m-005",
+        "details": {
+          "description": "Given an integer n, break it into the sum of k positive integers, where k >= 2, and maximize the product of those integers. Return the maximum product you can get.",
+          "examples": [
+            {
+              "input": "n = 2",
+              "output": "1"
+            },
+            {
+              "input": "n = 10",
+              "output": "36"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Valid Square",
+        "url": "https://leetcode.com/problems/valid-square/",
+        "difficulty": "Medium",
+        "id": "math-m-006",
+        "details": {
+          "description": "Given the coordinates of four points in 2D space p1, p2, p3, and p4, return true if the four points construct a square. The coordinate of a point pi is represented as [xi, yi]. The input is not given in any order.",
+          "examples": [
+            {
+              "input": "p1 = [0,0], p2 = [1,1], p3 = [1,0], p4 = [0,1]",
+              "output": "true"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "The Kth Factor of N",
+        "url": "https://leetcode.com/problems/the-kth-factor-of-n/",
+        "difficulty": "Medium",
+        "id": "math-m-007",
+        "details": {
+          "description": "You are given two positive integers n and k. A factor of an integer n is defined as an integer i where n % i == 0. Consider a list of all factors of n sorted in ascending order, return the kth factor in this list or return -1 if n has less than k factors.",
+          "examples": [
+            {
+              "input": "n = 12, k = 3",
+              "output": "3"
+            },
+            {
+              "input": "n = 7, k = 2",
+              "output": "7"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ],
+    "Hard": [
+      {
+        "title": "Basic Calculator",
+        "url": "https://leetcode.com/problems/basic-calculator/",
+        "difficulty": "Hard",
+        "id": "math-h-001",
+        "details": {
+          "description": "Given a string s representing a valid expression, implement a basic calculator to evaluate it, and return the result of the evaluation.",
+          "examples": [
+            {
+              "input": "s = \"1 + 1\"",
+              "output": "2"
+            },
+            {
+              "input": "s = \" 2-1 + 2 \"",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Max Points on a Line",
+        "url": "https://leetcode.com/problems/max-points-on-a-line/",
+        "difficulty": "Hard",
+        "id": "math-h-002",
+        "details": {
+          "description": "Given an array of points where points[i] = [xi, yi] represents a point on the X-Y plane, return the maximum number of points that lie on the same straight line.",
+          "examples": [
+            {
+              "input": "points = [[1,1],[2,2],[3,3]]",
+              "output": "3"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Permutation Sequence",
+        "url": "https://leetcode.com/problems/permutation-sequence/",
+        "difficulty": "Hard",
+        "id": "math-h-003",
+        "details": {
+          "description": "The set [1, 2, 3, ..., n] contains a total of n! unique permutations. By listing and labeling all of the permutations in order, we get the following sequence for n = 3: \"123\", \"132\", \"213\", \"231\", \"312\", \"321\". Given n and k, return the kth permutation sequence.",
+          "examples": [
+            {
+              "input": "n = 3, k = 3",
+              "output": "\"213\""
+            },
+            {
+              "input": "n = 4, k = 9",
+              "output": "\"2314\""
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      },
+      {
+        "title": "Number of Digit One",
+        "url": "https://leetcode.com/problems/number-of-digit-one/",
+        "difficulty": "Hard",
+        "id": "math-h-004",
+        "details": {
+          "description": "Given an integer n, count the total number of digit 1 appearing in all non-negative integers less than or equal to n.",
+          "examples": [
+            {
+              "input": "n = 13",
+              "output": "6"
+            },
+            {
+              "input": "n = 0",
+              "output": "0"
+            }
+          ],
+          "constraints": null,
+          "additionalInfo": null,
+          "fetchedAt": null
+        }
+      }
+    ]
+  }
+}
